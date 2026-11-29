@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Rosemary Harvest Hub | Grow, Harvest & Use Rosemary Year-Round" />
   <meta name="twitter:description" content="Grow rosemary, harvest it year-round, and use it in syrups, cocktails, mocktails, roasted vegetables, breads, and meals around the table." />
   <meta name="twitter:image" content="https://frombedtobar.com/images/guides/rosemary-guide-hero.png" />
-  <link rel="preload" as="image" href="/images/guides/rosemary-guide-hero.png" />
+  <link rel="preload" as="image" href="/images/guides/rosemary-guide-hero-1600.avif" type="image/avif">
   <meta name="theme-color" content="#4a5e3a" />
 
   <!-- JSON-LD: Article + HowTo + FAQPage -->
@@ -537,6 +537,11 @@
   background: var(--parchment);
 }
 
+.img-card-photo picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
 .img-card-photo img {
   width: 100%;
   height: 100%;
@@ -1674,13 +1679,11 @@
 
 <header class="page-header">
 
-  <img
-    src="images/guides/rosemary-guide-hero.png"
-    alt=""
-    class="page-header-bg"
-    aria-hidden="true"
-    fetchpriority="high"
-   width="1672" height="941" />
+    <picture>
+    <source type="image/avif" srcset="images/guides/rosemary-guide-hero-1600.avif">
+    <source type="image/webp" srcset="images/guides/rosemary-guide-hero-1600.webp">
+    <img src="images/guides/rosemary-guide-hero-1600.jpg" alt="A rosemary highball and a bottle of rosemary syrup with lemon and tied rosemary bundles, rosemary beds behind" class="page-header-bg" fetchpriority="high" width="1600" height="900">
+  </picture>
 
   <div class="header-inner">
 
@@ -2320,6 +2323,23 @@
 
   <div class="img-card-grid">
 
+  <a href="rosemary-cranberry-christmas-mocktail" class="img-card">
+    <div class="img-card-photo">
+      <!-- TODO: replace with Stephanie's photo -->
+      <picture>
+        <source type="image/avif" srcset="images/syrups/rosemary-syrup-800.avif">
+        <source type="image/webp" srcset="images/syrups/rosemary-syrup-800.webp">
+        <img src="images/syrups/rosemary-syrup-800.jpg" alt="A bottle of rosemary syrup with a rosemary sprig, standing in for the Christmas mocktail photo" width="800" height="450" loading="lazy">
+      </picture>
+    </div>
+    <div class="img-card-body">
+      <p class="img-card-eyebrow">Holiday mocktail</p>
+      <p class="img-card-title">Rosemary Cranberry Christmas Mocktail</p>
+      <p class="img-card-desc">Cranberry, orange, and rosemary syrup in a glass everyone at the table can drink.</p>
+      <span class="img-card-btn">Make the mocktail</span>
+    </div>
+  </a>
+
   <a href="recipe-rosemary-syrup" class="img-card">
     <div class="img-card-photo">
       <img src="images/syrups/rosemary-syrup.jpg" alt="Homemade rosemary simple syrup" width="1672" height="941" loading="lazy" />
@@ -2578,6 +2598,7 @@
   <a href="rosemary-guide" class="link-strip-link">Rosemary Guide</a>
   <a href="how-to-harvest-preserve-rosemary" class="link-strip-link">Harvest &amp; Preserve</a>
   <a href="recipe-rosemary-syrup" class="link-strip-link">Rosemary Syrup</a>
+  <a href="rosemary-cranberry-christmas-mocktail" class="link-strip-link">Christmas Mocktail</a>
   <a href="recipe-rosemary-bourbon-sour" class="link-strip-link">Rosemary Bourbon Sour</a>
   <a href="#coming-soon" class="link-strip-link">Focaccia — Coming Soon</a>
   <a href="#coming-soon" class="link-strip-link">Compound Butter — Coming Soon</a>

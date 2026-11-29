@@ -984,13 +984,11 @@
 
 <!-- ── HERO ── -->
 <header class="page-header lavender-hero">
-  <img class="page-header-bg"
-  src="/images/syrups/lavender-syrup-hero.jpg"
-  alt="Lavender simple syrup, fresh lavender, and lavender lemonade overlooking blooming lavender fields at sunset."
-  loading="eager"
-  fetchpriority="high"
-  width="1600"
-  height="900">
+    <picture>
+    <source type="image/avif" srcset="/images/syrups/lavender-syrup-hero-1600.avif">
+    <source type="image/webp" srcset="/images/syrups/lavender-syrup-hero-1600.webp">
+    <img src="/images/syrups/lavender-syrup-hero-1600.jpg" alt="Lavender simple syrup, fresh lavender, and lavender lemonade overlooking blooming lavender fields at sunset." class="page-header-bg" fetchpriority="high" width="1536" height="864">
+  </picture>
   <div class="header-inner">
     <a href="lavender-guide" class="header-back">← Lavender Guide</a>
     <p class="header-eyebrow">Lavender Simple Syrup</p>

@@ -538,6 +538,11 @@
       overflow: hidden;
       flex-shrink: 0;
     }
+    .card-image picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
     .card-image img {
       width: 100%;
       height: 100%;
@@ -723,13 +728,11 @@
 
 <header class="page-header">
 
-  <img
-    src="images/heroes/recipes-hero.png"
-    class="page-header-bg"
-    alt=""
-    aria-hidden="true"
-    fetchpriority="high"
-   width="1672" height="941" />
+    <picture>
+    <source type="image/avif" srcset="images/heroes/recipes-hero-1600.avif">
+    <source type="image/webp" srcset="images/heroes/recipes-hero-1600.webp">
+    <img src="images/heroes/recipes-hero-1600.jpg" alt="Two garden cocktails on a wooden table with basil, rosemary, citrus, and a basket of peaches, raised beds and an orchard behind" class="page-header-bg" fetchpriority="high" width="1600" height="900">
+  </picture>
 
   <div class="header-inner">
 
@@ -831,9 +834,47 @@
 
 <div class="recipe-grid" id="recipeGrid">
 
+    <!-- Rosemary Cranberry Christmas Mocktail -->
+    <div data-href="rosemary-cranberry-christmas-mocktail" class="recipe-card" data-tags="mocktail" data-name="Rosemary Cranberry Christmas Mocktail" data-season="winter" data-spirit="none" data-ingredients="rosemary cranberry orange" data-garden="1" data-order="0" data-inseason="true">
+      <div class="card-image">
+        <!-- TODO: replace with Stephanie's photo -->
+        <picture>
+          <source type="image/avif" srcset="images/syrups/rosemary-syrup-800.avif">
+          <source type="image/webp" srcset="images/syrups/rosemary-syrup-800.webp">
+          <img src="images/syrups/rosemary-syrup-800.jpg" alt="A bottle of golden rosemary syrup with a fresh rosemary sprig, standing in for the Christmas mocktail photo" loading="lazy" width="800" height="450">
+        </picture>
+      </div>
+      <div class="card-top" data-emoji="🎄">
+        <div class="card-number">Christmas · Mocktail</div>
+        <div class="card-name">Rosemary Cranberry Christmas Mocktail</div>
+      </div>
+      <div class="card-body">
+        <ul class="card-ingredients">
+          <li>2 oz 100% cranberry juice</li>
+          <li>🌱 ¾ oz rosemary simple syrup</li>
+          <li>½ oz fresh orange juice</li>
+          <li>4 oz sparkling water</li>
+          <li>🌱 Rosemary sprig + cranberries</li>
+        </ul>
+        <p class="method-text">Build over ice in a highball glass. Stir the cranberry, rosemary syrup, and orange, then top gently with sparkling water. Garnish with rosemary and a few cranberries. An optional 1½ oz of gin or vodka can go in before the bubbles.</p>
+        <div class="garden-note">
+          <span class="garden-note-icon">🌱</span>
+          <span class="garden-note-text">Rosemary stays green through a mild winter. Cut a few sprigs for the syrup and the glass.</span>
+        </div>
+        <div class="card-actions">
+          <a href="rosemary-cranberry-christmas-mocktail" class="card-primary-link">Full recipe →</a>
+          <div class="card-related-links"><a href="recipe-rosemary-syrup" style="color:inherit;">Rosemary Syrup →</a></div>
+        </div>
+      </div>
+    </div>
+
     <!-- 1 -->
     <div data-href="recipe-strawberry-basil-smash" class="recipe-card" data-tags="cocktail mocktail" data-name="Strawberry Basil Smash" data-season="spring" data-spirit="vodka" data-ingredients="strawberry basil lemon" data-garden="2" data-order="1" data-inseason="true">
-      <div class="card-image"><img src="images/strawberry-basil-smash.jpeg" alt="A Strawberry Basil Smash cocktail in a rocks glass with fresh strawberries and basil garnish" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/strawberry-basil-smash-800.avif">
+        <source type="image/webp" srcset="images/strawberry-basil-smash-800.webp">
+        <img src="images/strawberry-basil-smash-800.jpg" alt="A Strawberry Basil Smash cocktail in a rocks glass with fresh strawberries and basil garnish" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🍓">
         <div class="card-number">No. 01 · Spring</div>
         <div class="card-name">Strawberry Basil Smash</div>
@@ -882,7 +923,11 @@
 
     <!-- 2 -->
     <div data-href="recipe-cucumber-mint-gin-tonic" class="recipe-card" data-tags="cocktail mocktail" data-name="Cucumber Mint Gin Tonic" data-season="summer" data-spirit="gin" data-ingredients="cucumber mint lime" data-garden="2" data-order="2" data-inseason="true">
-      <div class="card-image"><img src="images/cucumber-mint-gin-tonic.jpeg" alt="A Cucumber Mint Gin and Tonic in a highball glass with cucumber ribbons and fresh mint" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/cucumber-mint-gin-tonic-800.avif">
+        <source type="image/webp" srcset="images/cucumber-mint-gin-tonic-800.webp">
+        <img src="images/cucumber-mint-gin-tonic-800.jpg" alt="A Cucumber Mint Gin and Tonic in a highball glass with cucumber ribbons and fresh mint" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🥒">
         <div class="card-number">No. 02 · Summer</div>
         <div class="card-name">Cucumber Mint Gin &amp; Tonic</div>
@@ -929,7 +974,11 @@
 
     <!-- 3 -->
     <div data-href="recipe-lavender-lemon-spritz" class="recipe-card" data-tags="cocktail mocktail" data-name="Lavender Lemon Spritz" data-featured="true" data-season="spring" data-spirit="vodka" data-ingredients="lavender lemon" data-garden="1" data-order="3" data-inseason="true">
-      <div class="card-image"><img src="images/lavender-lemon-spritz.jpeg" alt="A Lavender Lemon Spritz in a wine glass with a lavender sprig garnish" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/lavender-lemon-spritz-800.avif">
+        <source type="image/webp" srcset="images/lavender-lemon-spritz-800.webp">
+        <img src="images/lavender-lemon-spritz-800.jpg" alt="A Lavender Lemon Spritz in a wine glass with a lavender sprig garnish" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌸">
         <div class="card-number">No. 03 · Spring</div>
         <div class="card-name">Lavender Lemon Spritz</div>
@@ -974,7 +1023,8 @@
     </div>
 
     <!-- 4 -->
-    <div class="recipe-card" data-tags="cocktail mocktail" data-name="Jalapeno Watermelon Margarita" data-season="summer" data-spirit="tequila" data-ingredients="jalapeno watermelon lime" data-garden="1" data-order="4" data-inseason="false">
+    <!-- Hidden: no recipe page yet for Jalapeño Watermelon Margarita. This card stays in the source so it can be restored when the page exists.
+<div class="recipe-card" data-tags="cocktail mocktail" data-name="Jalapeno Watermelon Margarita" data-season="summer" data-spirit="tequila" data-ingredients="jalapeno watermelon lime" data-garden="1" data-order="4" data-inseason="false">
       <div class="card-image"><img src="images/jalapeno-watermelon-margarita.jpeg" alt="A Jalapeno Watermelon Margarita in a salt-rimmed glass with a watermelon wedge and jalapeno slice" loading="lazy"  width="1536" height="864" /></div>
       <div class="card-top" data-emoji="🍉">
         <div class="card-number">No. 04 · Mid-Summer</div>
@@ -1017,10 +1067,15 @@
         </div>
       </div>
     </div>
+-->
 
     <!-- 5 -->
     <div data-href="recipe-garden-herb-gimlet" class="recipe-card" data-tags="cocktail mocktail" data-name="Garden Herb Gimlet" data-season="all" data-spirit="gin" data-ingredients="thyme rosemary lime" data-garden="2" data-order="5" data-inseason="true">
-      <div class="card-image"><img src="images/garden-herb-gimlet.jpeg" alt="A Garden Herb Gimlet in a coupe glass with a fresh herb garnish from the garden" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/garden-herb-gimlet-800.avif">
+        <source type="image/webp" srcset="images/garden-herb-gimlet-800.webp">
+        <img src="images/garden-herb-gimlet-800.jpg" alt="A Garden Herb Gimlet in a coupe glass with a fresh herb garnish from the garden" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌿">
         <div class="card-number">No. 05 · Year-Round</div>
         <div class="card-name">Garden Herb Gimlet</div>
@@ -1065,7 +1120,11 @@
 
     <!-- 6 -->
     <div data-href="recipe-peach-honey-bourbon-smash" class="recipe-card" data-tags="cocktail mocktail" data-name="Peach Honey Bourbon Smash" data-season="summer" data-spirit="bourbon" data-ingredients="peach thyme lemon" data-garden="1" data-order="6" data-inseason="false">
-      <div class="card-image"><img src="images/peach-honey-bourbon-smash.jpeg" alt="A Peach Honey Bourbon Smash over ice with fresh peach slices and a sprig of thyme" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/peach-honey-bourbon-smash-800.avif">
+        <source type="image/webp" srcset="images/peach-honey-bourbon-smash-800.webp">
+        <img src="images/peach-honey-bourbon-smash-800.jpg" alt="A Peach Honey Bourbon Smash over ice with fresh peach slices and a sprig of thyme" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🍑">
         <div class="card-number">No. 06 · July–August</div>
         <div class="card-name">Peach &amp; Honey Bourbon Smash</div>
@@ -1112,7 +1171,11 @@
 
     <!-- 7 -->
     <div data-href="recipe-hibiscus-paloma" class="recipe-card" data-tags="cocktail mocktail" data-name="Hibiscus Paloma" data-season="summer" data-spirit="tequila" data-ingredients="hibiscus grapefruit lime" data-garden="1" data-order="7" data-inseason="false">
-      <div class="card-image"><img src="images/hibiscus-paloma.jpeg" alt="A Hibiscus Paloma in a tall glass with a deep pink hue from dried hibiscus and fresh grapefruit" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/hibiscus-paloma-800.avif">
+        <source type="image/webp" srcset="images/hibiscus-paloma-800.webp">
+        <img src="images/hibiscus-paloma-800.jpg" alt="A Hibiscus Paloma in a tall glass with a deep pink hue from dried hibiscus and fresh grapefruit" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌺">
         <div class="card-number">No. 07 · Summer</div>
         <div class="card-name">Hibiscus Paloma</div>
@@ -1161,7 +1224,8 @@
     </div>
 
     <!-- 8 -->
-    <div class="recipe-card" data-tags="cocktail mocktail" data-name="Blueberry Lemon Mint Mojito" data-season="summer" data-spirit="rum" data-ingredients="blueberry mint lemon" data-garden="2" data-order="8" data-inseason="true">
+    <!-- Hidden: no recipe page yet for Blueberry Lemon Mint Mojito. This card stays in the source so it can be restored when the page exists.
+<div class="recipe-card" data-tags="cocktail mocktail" data-name="Blueberry Lemon Mint Mojito" data-season="summer" data-spirit="rum" data-ingredients="blueberry mint lemon" data-garden="2" data-order="8" data-inseason="true">
       <div class="card-image"><img src="images/blueberry-lemon-mint-mojito.jpeg" alt="A Blueberry Lemon Mint Mojito with muddled blueberries and fresh mint over ice" loading="lazy"  width="1536" height="864" /></div>
       <div class="card-top" data-emoji="🫐">
         <div class="card-number">No. 08 · Summer</div>
@@ -1203,9 +1267,11 @@
         </div>
       </div>
     </div>
+-->
 
     <!-- 9 -->
-    <div class="recipe-card" data-tags="cocktail mocktail" data-name="Tomato Water Bloody Mary" data-season="summer" data-spirit="vodka" data-ingredients="tomato basil lemon" data-garden="2" data-order="9" data-inseason="false">
+    <!-- Hidden: no recipe page yet for Tomato Water Bloody Mary. This card stays in the source so it can be restored when the page exists.
+<div class="recipe-card" data-tags="cocktail mocktail" data-name="Tomato Water Bloody Mary" data-season="summer" data-spirit="vodka" data-ingredients="tomato basil lemon" data-garden="2" data-order="9" data-inseason="false">
       <div class="card-image"><img src="images/tomato-water-bloody-mary.jpg" alt="A Tomato Water Bloody Mary in a tall glass with a celery stalk and garden herb garnish" loading="lazy"  width="1672" height="941" /></div>
       <div class="card-top" data-emoji="🍅">
         <div class="card-number">No. 09 · July–September</div>
@@ -1250,9 +1316,11 @@
         </div>
       </div>
     </div>
+-->
 
     <!-- 10 -->
-    <div class="recipe-card" data-tags="cocktail mocktail" data-name="Elderflower Cucumber Gin Fizz" data-season="spring" data-spirit="gin" data-ingredients="elderflower cucumber lemon" data-garden="2" data-order="10" data-inseason="true">
+    <!-- Hidden: no recipe page yet for Elderflower Cucumber Gin Fizz. This card stays in the source so it can be restored when the page exists.
+<div class="recipe-card" data-tags="cocktail mocktail" data-name="Elderflower Cucumber Gin Fizz" data-season="spring" data-spirit="gin" data-ingredients="elderflower cucumber lemon" data-garden="2" data-order="10" data-inseason="true">
       <div class="card-image"><img src="images/elderflower-cucumber-gin-fizz.jpeg" alt="An Elderflower Cucumber Gin Fizz in a Collins glass with cucumber slices and a floral garnish" loading="lazy"  width="1536" height="864" /></div>
       <div class="card-top" data-emoji="🌼">
         <div class="card-number">No. 10 · Late Spring</div>
@@ -1296,6 +1364,7 @@
 </div>
         </div>
       </div>
+-->
     </div>
 
     <div class="no-results" id="noResults">No recipes match your search — try adjusting the filters.</div>
@@ -1304,7 +1373,11 @@
 
   <!-- Lavender Syrup -->
   <div class="recipe-card" data-tags="syrup" data-name="Lavender Syrup" data-season="spring" data-spirit="none" data-ingredients="lavender" data-garden="1" data-order="11" data-inseason="true">
-    <div class="card-image"><img src="images/lavender-syrup.jpeg" alt="A jar of homemade lavender simple syrup beside fresh lavender sprigs from the garden" loading="lazy"  width="1536" height="864" /></div>
+    <div class="card-image">    <picture>
+      <source type="image/avif" srcset="images/lavender-syrup-800.avif">
+      <source type="image/webp" srcset="images/lavender-syrup-800.webp">
+      <img src="images/lavender-syrup-800.jpg" alt="A jar of homemade lavender simple syrup beside fresh lavender sprigs from the garden" loading="lazy" width="800" height="450">
+    </picture></div>
       <div class="card-top" data-emoji="🌸" style="background:var(--terracotta);">
       <div class="card-number">Syrup · Spring</div>
       <div class="card-name">Lavender Syrup</div>
@@ -1331,7 +1404,11 @@
   <!-- ── PLUM CLUSTER CARDS ── -->
   <div data-href="cocktails-plum-bourbon-sour" class="recipe-card" data-tags="cocktail" data-name="Plum Bourbon Sour" data-season="summer" data-spirit="bourbon" data-ingredients="plum lemon bourbon" data-garden="2" data-order="15" data-inseason="true">
     
-      <div class="card-image"><img src="images/plum-bourbon-sour.png" alt="A Plum Bourbon Sour in a coupe glass showing a deep purple hue" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/plum-bourbon-sour-800.avif">
+        <source type="image/webp" srcset="images/plum-bourbon-sour-800.webp">
+        <img src="images/plum-bourbon-sour-800.jpg" alt="A Plum Bourbon Sour in a coupe glass showing a deep purple hue" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🍑">
       <div class="card-number">No. 12 · Late Summer · Seasonal</div>
       <div class="card-name">Plum Bourbon Sour</div>
@@ -1380,7 +1457,11 @@
 
   <div data-href="mocktails-sparkling-plum-mocktail" class="recipe-card" data-tags="mocktail" data-name="Sparkling Plum Mocktail" data-season="summer" data-spirit="none" data-ingredients="plum lemon mint" data-garden="2" data-order="16" data-inseason="true">
     
-      <div class="card-image"><img src="images/sparkling-plum-mocktail.png" alt="A Sparkling Plum Mocktail in a tall glass with a lemon wheel garnish" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/sparkling-plum-mocktail-800.avif">
+        <source type="image/webp" srcset="images/sparkling-plum-mocktail-800.webp">
+        <img src="images/sparkling-plum-mocktail-800.jpg" alt="A Sparkling Plum Mocktail in a tall glass with a lemon wheel garnish" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌿">
       <div class="card-number">No. 13 · Late Summer · Alcohol-Free</div>
       <div class="card-name">Sparkling Plum Mocktail</div>
@@ -1418,7 +1499,11 @@
 
   <div data-href="recipe-plum-simple-syrup" class="recipe-card" data-tags="syrup" data-name="Plum Simple Syrup" data-season="summer" data-spirit="none" data-ingredients="plum lemon" data-garden="2" data-order="17" data-inseason="true">
     
-      <div class="card-image"><img src="images/plum-simple-syrup.png" alt="A jar of jewel-toned homemade plum simple syrup beside fresh plums" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/plum-simple-syrup-800.avif">
+        <source type="image/webp" srcset="images/plum-simple-syrup-800.webp">
+        <img src="images/plum-simple-syrup-800.jpg" alt="A jar of jewel-toned homemade plum simple syrup beside fresh plums" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🫙" style="background:var(--terracotta);">
       <div class="card-number">Syrup · Late Summer · Seasonal</div>
       <div class="card-name">Plum Simple Syrup</div>
@@ -1455,7 +1540,11 @@
 
   <div data-href="preserves-plum-jam" class="recipe-card" data-tags="syrup" data-name="Homemade Plum Jam" data-season="summer" data-spirit="none" data-ingredients="plum lemon sugar" data-garden="2" data-order="18" data-inseason="true">
     
-      <div class="card-image"><img src="images/plum-jam.png" alt="Jars of deep ruby homemade plum jam sealed and ready for the pantry" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/plum-jam-800.avif">
+        <source type="image/webp" srcset="images/plum-jam-800.webp">
+        <img src="images/plum-jam-800.jpg" alt="Jars of deep ruby homemade plum jam sealed and ready for the pantry" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🫙" style="background:var(--terracotta);">
       <div class="card-number">Preserves · Late Summer · Canning</div>
       <div class="card-name">Homemade Plum Jam</div>
@@ -1494,7 +1583,11 @@
   <!-- Garden Mojito -->
   <div data-href="cocktails-garden-mojito" class="recipe-card" data-tags="cocktail" data-name="Garden Mojito" data-season="summer" data-spirit="rum" data-ingredients="mint lime rum" data-garden="2" data-order="17" data-inseason="true">
     
-      <div class="card-image"><img src="images/garden-mojito.png" alt="A Garden Mojito in a highball glass with fresh spearmint garnish" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/garden-mojito-800.avif">
+        <source type="image/webp" srcset="images/garden-mojito-800.webp">
+        <img src="images/garden-mojito-800.jpg" alt="A Garden Mojito in a highball glass with fresh spearmint garnish" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🍹">
       <div class="card-number">No. 14 · Summer</div>
       <div class="card-name">Garden Mojito</div>
@@ -1543,7 +1636,11 @@
   <!-- Sparkling Mint Limeade -->
   <div data-href="mocktails-sparkling-mint-limeade" class="recipe-card" data-tags="mocktail" data-name="Sparkling Mint Limeade" data-season="summer" data-spirit="none" data-ingredients="mint lime" data-garden="2" data-order="18" data-inseason="true">
     
-      <div class="card-image"><img src="images/sparkling-mint-limeade.png" alt="A Sparkling Mint Limeade in a highball glass with fresh mint and lime" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/sparkling-mint-limeade-800.avif">
+        <source type="image/webp" srcset="images/sparkling-mint-limeade-800.webp">
+        <img src="images/sparkling-mint-limeade-800.jpg" alt="A Sparkling Mint Limeade in a highball glass with fresh mint and lime" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌿">
       <div class="card-number">No. 15 · Summer · Alcohol-Free</div>
       <div class="card-name">Sparkling Mint Limeade</div>
@@ -1581,7 +1678,11 @@
   <!-- Mint Syrup -->
   <div data-href="recipe-mint-simple-syrup" class="recipe-card" data-tags="syrup" data-name="Mint Syrup" data-season="all" data-spirit="none" data-ingredients="mint" data-garden="1" data-order="12" data-inseason="true">
     
-      <div class="card-image"><img src="images/mint-simple-syrup.png" alt="Fresh garden spearmint beside a jar of homemade mint simple syrup" loading="lazy"  width="1672" height="941" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/mint-simple-syrup-800.avif">
+        <source type="image/webp" srcset="images/mint-simple-syrup-800.webp">
+        <img src="images/mint-simple-syrup-800.jpg" alt="Fresh garden spearmint beside a jar of homemade mint simple syrup" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌿" style="background:var(--terracotta);">
       <div class="card-number">Syrup · Year-Round</div>
       <div class="card-name">Mint Syrup</div>
@@ -1605,9 +1706,10 @@
   </div>
 
   <!-- Thyme & Rosemary Syrup -->
-  <div class="recipe-card" data-tags="syrup" data-name="Thyme Rosemary Syrup" data-season="all" data-spirit="none" data-ingredients="thyme rosemary" data-garden="2" data-order="13" data-inseason="true">
+  <!-- Hidden: no recipe page yet for Thyme & Rosemary Syrup. This card stays in the source so it can be restored when the page exists.
+<div class="recipe-card" data-tags="syrup" data-name="Thyme Rosemary Syrup" data-season="all" data-spirit="none" data-ingredients="thyme rosemary" data-garden="2" data-order="13" data-inseason="true">
     <div class="card-image"><img src="images/thyme-rosemary-syrup.jpg" alt="A jar of homemade thyme and rosemary herb syrup beside fresh sprigs from the garden" loading="lazy"  width="1024" height="576" /></div>
-      <div class="card-top" data-emoji="🌱" style="background:var(--terracotta);">
+      <div class="card-top" data-emoji="🌱" style="background:var(&#45;&#45;terracotta);">
       <div class="card-number">Syrup · Year-Round</div>
       <div class="card-name">Thyme &amp; Rosemary Syrup</div>
     </div>
@@ -1624,10 +1726,15 @@
       </div>
     </div>
   </div>
+-->
 
     <!-- Rosemary Bourbon Sour -->
     <div data-href="recipe-rosemary-bourbon-sour" class="recipe-card" data-tags="cocktail mocktail" data-name="Rosemary Bourbon Sour" data-season="fall" data-spirit="bourbon" data-ingredients="rosemary lemon honey" data-garden="1" data-order="14" data-inseason="false">
-      <div class="card-image"><img src="images/rosemary-bourbon-sour.jpeg" alt="A Rosemary Bourbon Sour in a coupe glass with a fresh rosemary sprig garnish" loading="lazy"  width="1536" height="864" /></div>
+      <div class="card-image">      <picture>
+        <source type="image/avif" srcset="images/rosemary-bourbon-sour-800.avif">
+        <source type="image/webp" srcset="images/rosemary-bourbon-sour-800.webp">
+        <img src="images/rosemary-bourbon-sour-800.jpg" alt="A Rosemary Bourbon Sour in a coupe glass with a fresh rosemary sprig garnish" loading="lazy" width="800" height="450">
+      </picture></div>
       <div class="card-top" data-emoji="🌿">
         <div class="card-number">No. 11 · Fall & Winter</div>
         <div class="card-name">Rosemary Bourbon Sour</div>

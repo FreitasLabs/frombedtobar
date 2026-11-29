@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="From Bed to Bar is Stephanie's garden-to-glass project — real recipes built around what you actually grow, for home gardeners and curious home bartenders." />
   <meta name="twitter:image" content="https://frombedtobar.com/images/heroes/about-hero.png" />
 
-  <link rel="preload" as="image" href="/images/heroes/about-hero.png" />
+  <link rel="preload" as="image" href="/images/heroes/about-hero-1600.avif" type="image/avif">
   <meta name="theme-color" content="#b85c38" />
 
   <!-- JSON-LD: Person + Organization -->
@@ -1074,13 +1074,11 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
 <!-- ── HERO ── -->
 <header class="page-header">
 
-  <img
-    src="images/heroes/about-hero.png"
-    class="page-header-bg"
-    alt=""
-    aria-hidden="true"
-    fetchpriority="high"
-   width="1672" height="941" />
+    <picture>
+    <source type="image/avif" srcset="images/heroes/about-hero-1600.avif">
+    <source type="image/webp" srcset="images/heroes/about-hero-1600.webp">
+    <img src="images/heroes/about-hero-1600.jpg" alt="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds" class="page-header-bg" fetchpriority="high" width="1600" height="900">
+  </picture>
 
   <div class="header-inner">
 
