@@ -370,48 +370,7 @@
       }
     }
 
-    /* ── PRINT STYLES ── */
-    @media print {
-      nav, footer, .site-tagline,
-      .skip-link, .jump-nav, .link-strip,
-      .recipe-hero .hero-back, .hero-ctas,
-      .related-section, .faq-section,
-      [class*="related"],
-      .print-btn-wrap,
-      button:not(.print-btn) { display: none !important; }
-      body { padding-top: 0 !important; }
-      .print-footer-url {
-        display: block !important;
-        margin-top: 2rem;
-        font-family: monospace;
-        font-size: 8pt;
-        color: #888;
-      }
-
-      body { background: white !important; color: #000 !important; font-size: 12pt; }
-      main { padding-top: 0 !important; }
-
-      h1, h2, h3 { page-break-after: avoid; color: #000 !important; }
-      li, p { page-break-inside: avoid; }
-
-      a { color: #000 !important; text-decoration: none !important; }
-      a[href]::after { content: none !important; }
-
-      img.recipe-hero-img, img[class*="hero-bg"] { display: none !important; }
-
-      .recipe-hero, [class*="page-header"] {
-        background: white !important;
-        min-height: auto !important;
-        padding: 1rem 0 !important;
-      }
-
-      .recipe-body, .recipe-content, main {
-        padding: 0 !important;
-        max-width: 100% !important;
-      }
-
-      @page { margin: 1.5cm; size: letter; }
-    }
+    /* Print layout lives in print-card.css. The screen page is not what prints. */
   
 
 
@@ -506,9 +465,52 @@
 
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
 
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <!-- TODO: replace with Stephanie's photo -->
+      <img class="print-card-thumb" src="images/syrups/rosemary-syrup-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Rosemary Cranberry Christmas Mocktail</h1>
+        <p class="print-card-dek">Tart cranberry, fresh orange, and garden rosemary syrup. A holiday pour with no spirit required.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">2 oz</span> 100% cranberry juice</li>
+      <li><span class="print-card-qty">¾ oz</span> rosemary simple syrup</li>
+      <li><span class="print-card-qty">½ oz</span> fresh orange juice</li>
+      <li><span class="print-card-qty">4 oz</span> sparkling water</li>
+      <li><span class="print-card-qty">1 sprig</span> fresh rosemary, garnish</li>
+      <li><span class="print-card-qty">3–4</span> fresh cranberries, garnish</li>
+      <li><span class="print-card-qty">1 strip</span> orange peel, optional</li>
+      <li><span class="print-card-qty">Ice</span> to fill a highball glass</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Fill a tall highball glass with ice and pack it well.</li>
+      <li>Pour in the cranberry juice, rosemary syrup, and orange juice. Stir about 10 seconds.</li>
+      <li>Taste before the bubbles go in. Add a little more syrup if it is too tart, or a little more orange if it needs snap.</li>
+      <li>Pour the sparkling water down the inside of the glass. One slow stir from the bottom.</li>
+      <li>Garnish with rosemary, cranberries, and orange peel if you have it. Serve immediately.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Add 1½ oz gin or vodka with the juices, before the sparkling water, then taste and adjust. Must be 21 or older. Drink responsibly.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/rosemary-cranberry-christmas-mocktail</p>
+  </article>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
