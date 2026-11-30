@@ -620,11 +620,55 @@
 
       @page { margin: 1.5cm; size: letter; }
     }
+
+    .print-btn-wrap { display: flex; justify-content: flex-end; margin: 0 0 1.25rem; }
+    .print-btn { font-family: "DM Mono", monospace; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.5rem 1.1rem; background: none; border: 1px solid rgba(59,42,26,0.25); color: var(--bark); cursor: pointer; }
+    .print-btn::before { content: "⎙ "; }
   </style>
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/syrups/rosemary-syrup-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Rosemary Simple Syrup</h1>
+        <p class="print-card-dek">Earthy, aromatic rosemary syrup for cocktails, mocktails, lemonades, and sparkling drinks.</p>
+        <p class="print-card-meta">
+          <span>Yield: About 1½ cups</span>
+          <span>Time: 5 min prep, 10 min cook, 20–30 min steep</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">1 cup</span> water</li>
+      <li><span class="print-card-qty">1 cup</span> granulated sugar</li>
+      <li><span class="print-card-qty">4 sprigs</span> fresh rosemary</li>
+      <li><span class="print-card-qty">1 strip</span> lemon peel, optional</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Combine the sugar and water in a small saucepan over medium heat.</li>
+      <li>Stir until the sugar dissolves. Do not boil hard — a gentle simmer is enough.</li>
+      <li>Remove from the heat and add the rosemary sprigs. Add the lemon peel if you are using it.</li>
+      <li>Steep 20–30 minutes, tasting as it goes. Pull the rosemary when the syrup tastes earthy and aromatic, not bitter.</li>
+      <li>Strain out the rosemary and pour the syrup into a clean glass bottle or jar.</li>
+      <li>Cool to room temperature, then seal. Label the jar with the date.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Storage</h2>
+      <p>Refrigerate in a sealed glass jar or bottle for up to 3 weeks. Freeze in ice cube trays for up to 6 months; each standard cube is about 1 oz.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-rosemary-syrup</p>
+  </article>
 
 <!-- ── NAV ── -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -694,6 +738,9 @@
   <p class="section-eyebrow">The recipe</p>
   <h2 class="section-title">Rosemary Simple Syrup</h2>
   <p class="section-intro">Three ingredients, one saucepan, twenty minutes of patience. The result is a syrup that carries real garden character — piney, resinous, faintly floral — without any of the bitterness you'd get from over-extracting. The steep time does the work; the heat just gets the sugar dissolved.</p>
+  <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
 
   <div class="recipe-summary">
     <div class="summary-item">
