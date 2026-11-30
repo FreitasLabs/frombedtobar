@@ -948,8 +948,47 @@
   </style>
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/syrups/basil-syrup-summer-in-a-glass-1600.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Basil Simple Syrup</h1>
+        <p class="print-card-dek">Bright basil syrup for lemonade, sparkling water, mocktails, and summer cocktails.</p>
+        <p class="print-card-meta">
+          <span>Yield: About 1½ cups</span>
+          <span>Time: 5 min prep, steep 20–30 min</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">1 cup</span> water</li>
+      <li><span class="print-card-qty">1 cup</span> sugar</li>
+      <li><span class="print-card-qty">½ cup</span> loosely packed fresh basil leaves</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Add the water and sugar to a small saucepan.</li>
+      <li>Warm gently over medium heat, stirring until the sugar dissolves.</li>
+      <li>Take the pan off the heat and stir in the basil leaves.</li>
+      <li>Steep 20–30 minutes, tasting as the flavor develops.</li>
+      <li>Strain out the leaves without pressing too hard.</li>
+      <li>Let the syrup cool, then bottle it.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Storage</h2>
+      <p>Refrigerate in a clean jar or bottle for about 2 weeks. Freeze in ice cube trays for lemonade, iced tea, and later drinks.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-basil-syrup</p>
+  </article>
+
 
 
 <!-- ── NAV ── -->
@@ -985,13 +1024,11 @@
 
 <!-- ── HERO ── -->
 <header class="page-header basil-hero">
-  <img class="page-header-bg"
-  src="/images/syrups/basil-syrup-summer-in-a-glass.jpg"
-  alt="A pitcher of basil lemonade rests near an open kitchen window with warm August garden light outside."
-  loading="eager"
-  fetchpriority="high"
-  width="1600"
-  height="900">
+    <picture>
+    <source type="image/avif" srcset="/images/syrups/basil-syrup-summer-in-a-glass-1600.avif">
+    <source type="image/webp" srcset="/images/syrups/basil-syrup-summer-in-a-glass-1600.webp">
+    <img src="/images/syrups/basil-syrup-summer-in-a-glass-1600.jpg" alt="A pitcher of basil lemonade rests near an open kitchen window with warm August garden light outside." class="page-header-bg" fetchpriority="high" width="1536" height="864">
+  </picture>
   <div class="header-inner">
     <a href="basil-guide" class="header-back">← Basil Guide</a>
     <p class="header-eyebrow">Basil Simple Syrup</p>
@@ -1088,6 +1125,9 @@
 </section>
 
 <!-- ── RECIPE ── -->
+  <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
 <section class="content-section alt" id="recipe">
   <p class="section-eyebrow">The Recipe</p>
   <h2 class="section-title">Simple by design.</h2>

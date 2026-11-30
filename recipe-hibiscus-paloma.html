@@ -376,8 +376,48 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/hibiscus-paloma-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Hibiscus Paloma</h1>
+        <p class="print-card-dek">Hibiscus tea, grapefruit, lime, and grapefruit soda over a honey-salt rim.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 10 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">1½ oz</span> hibiscus syrup</li>
+      <li><span class="print-card-qty">1 oz</span> fresh grapefruit juice</li>
+      <li><span class="print-card-qty">½ oz</span> fresh lime juice</li>
+      <li><span class="print-card-qty">1 oz</span> strong hibiscus tea, chilled</li>
+      <li><span class="print-card-qty">3 oz</span> grapefruit soda</li>
+      <li><span class="print-card-qty">1 Tbsp</span> honey plus ½ tsp flaky salt, for the rim</li>
+      <li><span class="print-card-qty">1 wedge</span> grapefruit, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Rim a tall glass with honey, then flaky salt, using a grapefruit wedge.</li>
+      <li>Fill with ice. Shake the syrup, grapefruit juice, lime juice, and chilled hibiscus tea with ice for 10 seconds.</li>
+      <li>Strain over the ice, top with the grapefruit soda, and stir once from the bottom. Garnish with grapefruit.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 2 oz tequila blanco, 1 oz hibiscus syrup, 1 oz grapefruit juice, ½ oz lime juice, and 2 oz grapefruit soda. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-hibiscus-paloma</p>
+  </article>
+
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -435,7 +475,10 @@
   <p class="section-eyebrow" style="color:var(--terracotta);">The Recipe</p>
   <h2 class="section-title" style="color:var(--bark);">Hibiscus <em style="color:var(--moss);">Paloma</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">This is a shaken-and-built drink — the base gets shaken, then topped with grapefruit soda in the glass. The honey-salt rim is not optional. It's what ties the tartness of the hibiscus and grapefruit together and makes each sip complete.</p>
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>

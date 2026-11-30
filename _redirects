@@ -1,3 +1,4 @@
 # Cloudflare Pages permanent route consolidation.
 # Keep this file at the root of the deployed static output.
 /lavender-simple-syrup /recipe-lavender-syrup 301
+/harvest-hub /herb-hub 301

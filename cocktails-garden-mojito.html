@@ -376,8 +376,48 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/garden-mojito-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Garden Mojito</h1>
+        <p class="print-card-dek">Coconut water, grape or apple juice, mint syrup, lime, and soda.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">1 oz</span> fresh coconut water</li>
+      <li><span class="print-card-qty">1 oz</span> white grape juice or apple juice</li>
+      <li><span class="print-card-qty">¾ oz</span> mint simple syrup</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lime juice</li>
+      <li><span class="print-card-qty">2 oz</span> soda water</li>
+      <li><span class="print-card-qty">1 sprig</span> fresh mint, garnish</li>
+      <li><span class="print-card-qty">1</span> lime wheel, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Add the coconut water, juice, mint syrup, and lime juice to a highball glass of ice. Stir briefly.</li>
+      <li>Top with the soda water and give one gentle stir.</li>
+      <li>Slap a mint sprig and press it into the ice. Add a lime wheel.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 2 oz white rum instead of the coconut water and juice. Keep the mint syrup, lime, and 2 oz soda. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/cocktails-garden-mojito</p>
+  </article>
+
 
 <!-- ── NAV ── -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -437,6 +477,9 @@
 </div>
 
 <!-- ── RECIPE ── -->
+  <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
 <section class="content-section" id="recipe">
   <p class="section-eyebrow">The recipe</p>
   <h2 class="section-title">Garden Mojito</h2>

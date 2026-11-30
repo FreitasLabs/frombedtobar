@@ -514,8 +514,48 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/lavender-lemon-spritz-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Lavender Lemon Spritz</h1>
+        <p class="print-card-dek">Lavender syrup, lemon, honey, and sparkling water over ice.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">¾ oz</span> lavender syrup</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lemon juice</li>
+      <li><span class="print-card-qty">1 tsp</span> honey</li>
+      <li><span class="print-card-qty">4 oz</span> sparkling water</li>
+      <li><span class="print-card-qty">1 sprig</span> lavender, garnish</li>
+      <li><span class="print-card-qty">1</span> lemon wheel, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Shake the lavender syrup, lemon juice, and honey with ice.</li>
+      <li>Strain into a wine glass or tall glass over ice.</li>
+      <li>Top with the sparkling water, poured down the side of the glass.</li>
+      <li>Garnish with a lavender sprig and a lemon wheel. Serve immediately.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 1 oz vodka and top with 3 oz prosecco plus a splash of soda, instead of the honey and 4 oz sparkling water. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-lavender-lemon-spritz</p>
+  </article>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <nav aria-label="Main navigation">
@@ -575,7 +615,10 @@
   <h2 class="section-title" style="color:var(--bark);">Lavender Lemon <em style="color:var(--moss);">Spritz</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">Both versions start with the same lavender syrup. The cocktail adds vodka and prosecco; the mocktail swaps in sparkling water and a touch of honey.</p>
 
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>
