@@ -515,8 +515,46 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/garden-herb-gimlet-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Garden Herb Gimlet</h1>
+        <p class="print-card-dek">Thyme syrup, lime, and soda, built over ice. The gin version is in the note.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">¾ oz</span> fresh thyme syrup</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lime juice</li>
+      <li><span class="print-card-qty">½ oz</span> simple syrup</li>
+      <li><span class="print-card-qty">4 oz</span> soda water</li>
+      <li><span class="print-card-qty">1 sprig</span> rosemary, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Build the thyme syrup, lime juice, and simple syrup in a glass over ice.</li>
+      <li>Top with the soda water.</li>
+      <li>Clap a rosemary sprig between your palms and lay it across the rim.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Shake 2 oz gin with ¾ oz thyme syrup and ¾ oz lime for 12–15 seconds, then strain into a coupe. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-garden-herb-gimlet</p>
+  </article>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <nav aria-label="Main navigation">
@@ -576,7 +614,10 @@
   <h2 class="section-title" style="color:var(--bark);">Garden Herb <em style="color:var(--moss);">Gimlet</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">The classic gimlet is gin, lime, and sweetener. Adding thyme syrup shifts it from simple to complex without losing the clean, bright character that makes a gimlet great.</p>
 
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>

@@ -525,8 +525,47 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/rosemary-bourbon-sour-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Rosemary Bourbon Sour</h1>
+        <p class="print-card-dek">Rosemary syrup, lemon, a little simple syrup, and sparkling water, with optional aquafaba foam.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">¾ oz</span> rosemary syrup</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lemon juice</li>
+      <li><span class="print-card-qty">½ oz</span> simple syrup</li>
+      <li><span class="print-card-qty">½ oz</span> aquafaba, for foam</li>
+      <li><span class="print-card-qty">3 oz</span> sparkling water</li>
+      <li><span class="print-card-qty">1 sprig</span> rosemary, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Dry shake the syrups, lemon juice, and aquafaba without ice for 15 seconds.</li>
+      <li>Add ice and shake another 12 seconds. Strain into a rocks glass.</li>
+      <li>Top with the sparkling water and add the rosemary sprig.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 2 oz bourbon with ¾ oz rosemary syrup and ¾ oz lemon. Optional ½ oz egg white or aquafaba. Garnish with rosemary and orange peel. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-rosemary-bourbon-sour</p>
+  </article>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <nav aria-label="Main navigation">
@@ -586,7 +625,10 @@
   <h2 class="section-title" style="color:var(--bark);">Rosemary <em style="color:var(--terracotta);">Bourbon Sour</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">A classic whiskey sour framework — spirit, citrus, sweetener — elevated by homemade rosemary syrup. Smoky, herbal, and exactly right for cooler evenings.</p>
 
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>

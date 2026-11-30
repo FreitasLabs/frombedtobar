@@ -370,8 +370,49 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/strawberry-basil-smash-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Strawberry Basil Smash</h1>
+        <p class="print-card-dek">Muddled strawberries and basil, lemon, grape juice, and sparkling water.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">4–5</span> fresh strawberries, hulled and quartered</li>
+      <li><span class="print-card-qty">4 leaves</span> fresh basil</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lemon juice</li>
+      <li><span class="print-card-qty">½ oz</span> simple syrup</li>
+      <li><span class="print-card-qty">1 oz</span> white grape juice</li>
+      <li><span class="print-card-qty">3 oz</span> sparkling water</li>
+      <li><span class="print-card-qty">1</span> basil leaf and a strawberry slice, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Muddle the basil and quartered strawberries until the berries break down, about 5 presses.</li>
+      <li>Add the grape juice, lemon juice, and simple syrup. Shake with ice 12–15 seconds.</li>
+      <li>Double-strain into a rocks glass over fresh ice and top with the sparkling water.</li>
+      <li>Garnish with a slapped basil leaf and a strawberry slice.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 2 oz vodka or gin, skip the grape juice, and top with 2 oz soda water. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-strawberry-basil-smash</p>
+  </article>
+
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -428,7 +469,10 @@
   <p class="section-eyebrow" style="color:var(--terracotta);">The Recipe</p>
   <h2 class="section-title" style="color:var(--bark);">Strawberry <em style="color:var(--moss);">Basil Smash</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">Both versions use the same muddled base. The cocktail adds vodka; the mocktail keeps the full fruit-and-herb character with sparkling water and a touch of grape juice for body. Double-strain both — a fine mesh strainer is non-negotiable with a smash.</p>
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>

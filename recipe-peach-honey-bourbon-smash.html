@@ -376,8 +376,49 @@
     }
   </style>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="print-card.css">
 </head>
 <body>
+  <article class="print-card">
+    <header class="print-card-brand">
+      <img src="images/logo.png" alt="" width="28" height="28">
+      <span>From Bed to Bar</span>
+    </header>
+    <div class="print-card-heading">
+      <img class="print-card-thumb" src="images/peach-honey-bourbon-smash-800.jpg" alt="" width="84" height="84">
+      <div>
+        <h1>Peach Honey Bourbon Smash</h1>
+        <p class="print-card-dek">Muddled peach and thyme, lemon, and sparkling water. The bourbon version is in the note.</p>
+        <p class="print-card-meta">
+          <span>Yield: 1 drink</span>
+          <span>Time: 5 minutes</span>
+        </p>
+      </div>
+    </div>
+    <h2>Ingredients</h2>
+    <ul class="print-card-ingredients">
+      <li><span class="print-card-qty">½</span> ripe peach, pitted and quartered</li>
+      <li><span class="print-card-qty">½ oz</span> thyme honey syrup</li>
+      <li><span class="print-card-qty">¾ oz</span> fresh lemon juice</li>
+      <li><span class="print-card-qty">1 sprig</span> fresh thyme, for muddling</li>
+      <li><span class="print-card-qty">1 oz</span> fresh peach juice or chilled strong oolong tea</li>
+      <li><span class="print-card-qty">2 oz</span> sparkling water</li>
+      <li><span class="print-card-qty">1 slice</span> peach and a thyme sprig, garnish</li>
+    </ul>
+    <h2>Steps</h2>
+    <ol class="print-card-steps">
+      <li>Muddle the quartered peach and thyme sprig until the peach is broken down, about 6–8 presses.</li>
+      <li>Add the thyme honey syrup, lemon juice, and peach juice or chilled oolong. Shake hard with ice for 12–15 seconds.</li>
+      <li>Double-strain into a rocks glass over ice and top with the sparkling water.</li>
+      <li>Garnish with a peach slice and a thyme sprig.</li>
+    </ol>
+    <aside class="print-card-note">
+      <h2>Make it a cocktail</h2>
+      <p>Use 2 oz bourbon instead of the peach juice or tea, and skip the sparkling water. Must be 21 or older.</p>
+    </aside>
+    <p class="print-card-url">frombedtobar.com/recipe-peach-honey-bourbon-smash</p>
+  </article>
+
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -436,7 +477,10 @@
   <p class="section-eyebrow" style="color:var(--terracotta);">The Recipe</p>
   <h2 class="section-title" style="color:var(--bark);">Peach Honey <em style="color:var(--moss);">Bourbon Smash</em></h2>
   <p class="section-intro" style="color:rgba(30,22,14,0.78);">The cocktail version is built on bourbon; the mocktail uses strong chilled peach juice and tea for body. Both start with the same muddled peach and thyme honey base — the garden work is identical, the spirit is optional.</p>
-  <div class="recipe-tabs">
+    <div class="print-btn-wrap">
+    <button class="print-btn" type="button" onclick="window.print()">Print Recipe</button>
+  </div>
+<div class="recipe-tabs">
     <button class="recipe-tab active">🥃 Cocktail</button>
     <button class="recipe-tab">🌿 Mocktail</button>
     <button class="recipe-tab">📋 Method</button>
