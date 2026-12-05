@@ -641,7 +641,7 @@
 
     /* ── PRINT STYLES ── */
     @media print {
-      .site-nav, footer, .site-tagline,
+      .site-nav, footer, .site-tagline, .newsletter-section,
       .skip-link, .jump-nav, .link-strip,
       .recipe-hero .hero-back, .hero-ctas,
       .related-section, .faq-section,
@@ -1207,6 +1207,7 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
   </style>
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="newsletter.css">
 </head>
 <body>
 
@@ -1661,6 +1662,14 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
   </div>
 
 
+  <section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
+    <p class="newsletter-label">Stay Connected</p>
+    <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
+    <p class="newsletter-sub">No spam, no filler. Just seasonal recipes, what to plant this month, and the occasional tip that’ll make your next drink noticeably better.</p>
+    <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+    <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+  </section>
+
   <div class="site-tagline">
   <p><strong>Drink responsibly.</strong> Every mocktail on this site is just as good as the cocktail version. Enjoy the garden. Enjoy the bar. Be safe, be kind, and look after each other.</p>
 </div>
@@ -1750,5 +1759,6 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
     }
   });
 </script>
+  <script src="newsletter.js" defer></script>
 </body>
 </html>

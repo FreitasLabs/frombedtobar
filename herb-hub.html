@@ -770,7 +770,7 @@
 
     /* ── PRINT STYLES ── */
     @media print {
-      nav, footer, .site-tagline,
+      nav, footer, .site-tagline, .newsletter-section,
       .skip-link, .jump-nav, .link-strip,
       button:not(.print-btn) { display: none !important; }
       body { background: white !important; color: #000 !important; font-size: 12pt; }
@@ -871,6 +871,7 @@
   </style>
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="newsletter.css">
 </head>
 <body>
 <!-- ── NAV ── -->
@@ -1437,6 +1438,14 @@
 <a class="link-strip-link" href="blog-post-3">5 Cocktails Right Now</a>
 <a class="link-strip-link" href="about">About</a>
 </div>
+<section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
+  <p class="newsletter-label">Stay Connected</p>
+  <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
+  <p class="newsletter-sub">No spam, no filler. Just seasonal recipes, what to plant this month, and the occasional tip that’ll make your next drink noticeably better.</p>
+  <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+  <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+</section>
+
 <div class="site-tagline">
 <p><strong>Rooted in the garden. Raised around the table.</strong> Some things have become traditions. Others are still teaching us something new. But every season reminds us that life is better when we gather with the people — and muddy paws — we love most.</p>
 </div>
@@ -1530,5 +1539,6 @@
     });
   });
 </script>
+  <script src="newsletter.js" defer></script>
 </body>
 </html>

@@ -399,7 +399,7 @@
       }
     }
     @media print {
-      .site-nav, .jump-nav, .site-tagline, footer { display: none !important; }
+      .site-nav, .jump-nav, .site-tagline, .newsletter-section, footer { display: none !important; }
       .page-header { padding: 1rem 0; background: white; }
       .page-header::before { display: none; }
       .header-eyebrow, .header-title, .header-title em, .header-sub { color: black; }
@@ -443,6 +443,7 @@
   }
   </script>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="newsletter.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -480,7 +481,7 @@
     <header class="page-header">
       <p class="header-eyebrow">Privacy · FromBedtoBar.com</p>
       <h1 class="header-title">Privacy <em>Policy</em></h1>
-      <p class="header-sub">This policy explains the limited information involved when you visit From Bed to Bar or contact us directly, the service providers involved, and the choices available to you.</p>
+      <p class="header-sub">This policy explains the limited information involved when you visit From Bed to Bar, subscribe to the newsletter, or contact us directly, the service providers involved, and the choices available to you.</p>
     </header>
 
     <nav class="jump-nav" aria-label="Privacy policy sections">
@@ -496,7 +497,7 @@
     </nav>
 
     <div class="policy-body">
-      <p class="policy-intro">From Bed to Bar is a garden-to-glass editorial website operated by <strong>Mint 2 Be Home Solutions LLC</strong>. The Site does not currently offer user accounts, accept purchases, operate a newsletter, or intentionally use advertising or behavioral-analytics technology.</p>
+      <p class="policy-intro">From Bed to Bar is a garden-to-glass editorial website operated by <strong>Mint 2 Be Home Solutions LLC</strong>. The Site does not offer user accounts or accept purchases, and it does not intentionally use advertising or behavioral-analytics technology. Visitors may subscribe to an email newsletter, described below.</p>
 
       <section class="policy-section" id="operator">
         <div class="policy-number">01</div>
@@ -506,7 +507,7 @@
           <div><strong>Operator</strong>Mint 2 Be Home Solutions LLC</div>
           <div><strong>Privacy Email</strong><a href="mailto:owner.frombedtobar@gmail.com">owner.frombedtobar@gmail.com</a></div>
           <div><strong>Effective Date</strong>July 28, 2026</div>
-          <div><strong>Last Updated</strong>July 28, 2026</div>
+          <div><strong>Last Updated</strong>December 4, 2026</div>
         </div>
       </section>
       <hr class="policy-divider" />
@@ -515,7 +516,9 @@
         <div class="policy-number">02</div>
         <h2>Information Involved When You Use the Site</h2>
         <h3>Information you provide</h3>
-        <p>The Site does not currently contain contact forms, newsletter forms, account registration, or checkout. If you email us directly, we receive your email address and the information you choose to include in your message.</p>
+        <p>The Site does not contain account registration or checkout. If you email us directly, we receive your email address and the information you choose to include in your message.</p>
+        <h3>Newsletter</h3>
+        <p>If you subscribe to the newsletter, we collect the email address you submit and Kit (Kit.com, formerly ConvertKit) processes the subscription on our behalf. Subscriptions use double opt-in: Kit emails you a confirmation link, and you join the list only after you click it. We use that address only to send the newsletter, related confirmation or welcome messages, and service messages such as unsubscribe handling. We do not sell subscriber information or use it for cross-context behavioral advertising. Messages are sent from Steph from Bed to Bar at <a href="mailto:newsletter@frombedtobar.com">newsletter@frombedtobar.com</a>. You can unsubscribe at any time through the link in each email or by contacting <a href="mailto:owner.frombedtobar@gmail.com">owner.frombedtobar@gmail.com</a>.</p>
         <h3>Technical request information</h3>
         <p>When you request a page, our hosting and content-delivery provider, Cloudflare, processes technical information needed to deliver and protect the Site. This can include an IP address, requested URL, request date and time, browser or device information contained in HTTP headers, routing information, and security or network-event information.</p>
         <h3>Google Fonts requests</h3>
@@ -531,7 +534,8 @@
           <li>Deliver requested pages, images, fonts, and other Site resources;</li>
           <li>Protect the Site and its visitors from malicious traffic, abuse, and technical failures;</li>
           <li>Diagnose operational or security problems;</li>
-          <li>Respond when you contact us directly; and</li>
+          <li>Respond when you contact us directly;</li>
+          <li>Send the newsletter and related subscription messages you requested; and</li>
           <li>Comply with applicable legal obligations and enforce legal rights.</li>
         </ul>
         <p>We do not use personal information for targeted advertising, and we do not sell personal information.</p>
@@ -546,18 +550,19 @@
           <li><strong>Cloudflare:</strong> hosting, content delivery, network security, and request processing. Cloudflare may process IP addresses and network or request data under its service terms and privacy documentation.</li>
           <li><strong>Google Fonts:</strong> delivery of the Site’s typefaces. Google receives technical request data as described above.</li>
           <li><strong>Google Gmail:</strong> processing and storage of messages sent to our published email address.</li>
+          <li><strong>Kit:</strong> newsletter subscription processing, email delivery, unsubscribe and suppression handling. Kit receives the email address you submit and technical information needed to deliver and secure the form and emails. Kit’s privacy information is available at <a href="https://kit.com/privacy">https://kit.com/privacy</a>.</li>
         </ul>
         <p>We may also disclose information when reasonably necessary to comply with law, respond to lawful process, protect the Site or others, investigate abuse, or complete a legitimate corporate transaction involving the Site or its operator. We do not permit these providers to use information on our behalf for cross-context behavioral advertising.</p>
-        <p>Provider information is available from <a href="https://www.cloudflare.com/policies/privacy/">Cloudflare</a> and <a href="https://policies.google.com/privacy">Google</a>.</p>
+        <p>Provider information is available from <a href="https://www.cloudflare.com/policies/privacy/">Cloudflare</a>, <a href="https://policies.google.com/privacy">Google</a>, and <a href="https://kit.com/privacy">Kit</a>.</p>
       </section>
       <hr class="policy-divider" />
 
       <section class="policy-section" id="cookies">
         <div class="policy-number">05</div>
         <h2>Cookies, Analytics, and Tracking Signals</h2>
-        <p>The Site does not currently operate a newsletter, intentionally set first-party cookies, use advertising pixels, or include an owner-enabled behavioral-analytics script. Google states that its Google Fonts Web API does not set or log cookies.</p>
+        <p>The Site does not intentionally set first-party advertising cookies or include an owner-enabled behavioral-analytics script. The newsletter form loads Kit’s remote script, which may set cookies or similar storage as needed to run the form, prevent spam, and remember a completed subscription. We will assess whether additional consent controls are required if Kit’s actual cookie behavior goes beyond what is needed to provide the newsletter you requested. Google states that its Google Fonts Web API does not set or log cookies.</p>
         <p>Because the Site does not currently sell or share personal information for cross-context behavioral advertising or conduct cross-site behavioral tracking, browser “Do Not Track” and Global Privacy Control signals do not change the Site’s present operation. If our practices change in a way that makes a legally recognized opt-out signal applicable, we will update the Site and honor the signal as required before enabling that practice.</p>
-        <p>We will update this policy and assess whether consent controls are required before introducing non-essential cookies, analytics, advertising, or newsletter technology.</p>
+        <p>We will update this policy before introducing user accounts, commerce, behavioral analytics, advertising, or intentional targeting of additional jurisdictions.</p>
       </section>
       <hr class="policy-divider" />
 
@@ -565,7 +570,8 @@
         <div class="policy-number">06</div>
         <h2>Data Retention and Security</h2>
         <p>Routine email inquiries may be retained for up to 24 months after the last correspondence so we can respond, maintain context, and address follow-up questions. We may retain a message longer when reasonably necessary for security, fraud prevention, legal compliance, dispute resolution, or recordkeeping. You may request earlier deletion, subject to applicable exceptions.</p>
-        <p>Technical request information processed by Cloudflare and Google is retained according to the relevant provider’s settings, service terms, and legal obligations. From Bed to Bar does not maintain an independent visitor-profile database.</p>
+        <p>Newsletter email addresses are retained until you unsubscribe or we receive and process a valid deletion request, and for a short period afterward as needed for suppression, legal compliance, or security. Unsubscribed addresses may be kept on a suppression list so we do not email you again by mistake.</p>
+        <p>Technical request information processed by Cloudflare and Google is retained according to the relevant provider’s settings, service terms, and legal obligations. From Bed to Bar does not maintain an independent visitor-profile database of people who only browse the Site.</p>
         <p>We use reasonable administrative and technical safeguards appropriate to the limited information involved. No method of transmission or electronic storage can be guaranteed completely secure.</p>
       </section>
       <hr class="policy-divider" />
@@ -585,7 +591,7 @@
         <h2>California Privacy Information</h2>
         <p>California visitors may encounter the following categories of personal information in connection with the Site:</p>
         <ul>
-          <li><strong>Identifiers:</strong> IP address and, if you email us, your email address and name if supplied;</li>
+          <li><strong>Identifiers:</strong> IP address; if you email us, your email address and name if supplied; and, if you subscribe, your newsletter email address;</li>
           <li><strong>Internet or network activity:</strong> requested pages, request times, browser or device headers, routing information, and security-event information; and</li>
           <li><strong>Correspondence:</strong> the contents of messages you choose to send.</li>
         </ul>
@@ -604,7 +610,7 @@
       <section class="policy-section" id="changes">
         <div class="policy-number">10</div>
         <h2>Changes to This Policy</h2>
-        <p>We may revise this policy to reflect changes in the Site, our service providers, or applicable requirements. The “Last Updated” date identifies the current version. When required, we will provide additional notice before a material change takes effect. We will reassess this policy before introducing a newsletter, user accounts, commerce, behavioral analytics, advertising, or intentional targeting of additional jurisdictions.</p>
+        <p>We may revise this policy to reflect changes in the Site, our service providers, or applicable requirements. The “Last Updated” date identifies the current version. When required, we will provide additional notice before a material change takes effect. We will reassess this policy before introducing user accounts, commerce, behavioral analytics, advertising, or intentional targeting of additional jurisdictions.</p>
       </section>
       <hr class="policy-divider" />
 
@@ -618,6 +624,14 @@
         Website: <a href="https://frombedtobar.com">https://frombedtobar.com</a></p>
       </section>
     </div>
+
+    <section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
+      <p class="newsletter-label">Stay Connected</p>
+      <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
+      <p class="newsletter-sub">No spam, no filler. Just seasonal recipes, what to plant this month, and the occasional tip that’ll make your next drink noticeably better.</p>
+      <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+      <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+    </section>
 
     <div class="site-tagline">
       <p><strong>Drink responsibly.</strong> Every mocktail on this site is just as good as the cocktail version. Enjoy the garden. Enjoy the bar. Be safe, be kind, and look after each other.</p>
@@ -702,5 +716,6 @@
       });
     });
   </script>
+  <script src="newsletter.js" defer></script>
 </body>
 </html>

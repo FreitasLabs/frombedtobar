@@ -1357,7 +1357,7 @@
 
     /* ── PRINT STYLES ── */
     @media print {
-      nav, footer, .site-tagline,
+      nav, footer, .site-tagline, .newsletter-section,
       .skip-link, .jump-nav, .link-strip,
       .recipe-hero .hero-back, .hero-ctas,
       .related-section, .faq-section,
@@ -1724,6 +1724,7 @@
   </style>
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="newsletter.css">
 </head>
 <body>
 <!-- ── NAV ── -->
@@ -1984,6 +1985,22 @@
 <div class="faq-item"><button aria-controls="faq-a-4" aria-expanded="false" class="faq-question"><span>How do I know when plums are ready to pick?</span><span class="faq-icon">+</span></button><div class="faq-answer" hidden="" id="faq-a-4"><p>Color tells you when to start checking, but taste and texture tell you when to pick. A ripe plum gives slightly near the stem and releases easily from the tree.</p></div></div>
 <div class="faq-item"><button aria-controls="faq-a-5" aria-expanded="false" class="faq-question"><span>How many pounds of plums does a mature tree produce?</span><span class="faq-icon">+</span></button><div class="faq-answer" hidden="" id="faq-a-5"><p>A mature, healthy plum tree can produce 50 to 100 pounds of fruit in a good season, sometimes more. That is why preserving plans matter.</p></div></div>
 </div></section>
+<section class="newsletter-section newsletter-inline" id="newsletter-inline" data-newsletter="inline" aria-labelledby="newsletter-inline-heading">
+  <p class="newsletter-label">From the garden to your inbox</p>
+  <h2 class="newsletter-heading" id="newsletter-inline-heading">Mocktail-first recipes, <em>in season.</em></h2>
+  <p class="newsletter-sub">Get seasonal recipes and garden notes from our Folsom raised beds — mocktails first, and the syrups and herbs that make them.</p>
+  <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+  <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+</section>
+
+<section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
+  <p class="newsletter-label">Stay Connected</p>
+  <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
+  <p class="newsletter-sub">No spam, no filler. Just seasonal recipes, what to plant this month, and the occasional tip that’ll make your next drink noticeably better.</p>
+  <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+  <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+</section>
+
 <div class="site-tagline">
 <p><strong>Drink responsibly.</strong> Every mocktail on this site is just as good as the cocktail version. Enjoy the garden. Enjoy the bar. Be safe, be kind, and look after each other.</p>
 </div>
@@ -2077,5 +2094,6 @@
     });
   });
 </script>
+  <script src="newsletter.js" defer></script>
 </body>
 </html>
