@@ -397,7 +397,7 @@
       }
     }
     @media print {
-      .site-nav, .jump-nav, .site-tagline, footer { display: none !important; }
+      .site-nav, .jump-nav, .site-tagline, .newsletter-section, footer { display: none !important; }
       .page-header { padding: 1rem 0; background: white; }
       .page-header::before { display: none; }
       .header-eyebrow, .header-title, .header-title em, .header-sub { color: black; }
@@ -441,6 +441,7 @@
   }
   </script>
   <link rel="stylesheet" href="lifestyle-return.css">
+  <link rel="stylesheet" href="newsletter.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -494,7 +495,7 @@
     </nav>
 
     <div class="terms-body">
-      <p class="terms-intro">From Bed to Bar is a free garden-to-glass editorial website operated by <strong>Mint 2 Be Home Solutions LLC</strong>. The Site currently provides informational content only. It does not offer user accounts, accept purchases, operate a newsletter, or allow visitors to post content.</p>
+      <p class="terms-intro">From Bed to Bar is a free garden-to-glass editorial website operated by <strong>Mint 2 Be Home Solutions LLC</strong>. The Site currently provides informational content and an optional email newsletter. It does not offer user accounts, accept purchases, or allow visitors to post content.</p>
 
       <section class="terms-section" id="agreement">
         <div class="terms-number">01</div>
@@ -506,7 +507,8 @@
           <div><strong>Operator</strong>Mint 2 Be Home Solutions LLC</div>
           <div><strong>Website</strong>frombedtobar.com</div>
           <div><strong>Effective Date</strong>July 28, 2026</div>
-          <div><strong>Last Updated</strong>July 28, 2026</div>
+          <!-- Preview last-updated date. Confirm this date when the newsletter is approved to go live. -->
+          <div><strong>Last Updated</strong>December 5, 2026</div>
         </div>
       </section>
       <hr class="terms-divider" />
@@ -571,6 +573,7 @@
         <h2>Messages and Feedback</h2>
         <p>If you contact us, you are responsible for the information you choose to send and for having the right to send it. Do not send confidential, proprietary, unlawful, or infringing material.</p>
         <p>You may send suggestions or feedback voluntarily. Unless we agree otherwise in writing, feedback is not confidential, and you give us a nonexclusive, worldwide, royalty-free right to use it to evaluate and improve the Site. This does not transfer ownership of your original work or permit us to publish your name, private correspondence, photographs, recipes, or other submitted content without further permission.</p>
+        <p>If you subscribe to the newsletter, Kit sends a confirmation email first and you join the list only after you confirm. You will then receive emails at the address you submit, and you can unsubscribe at any time through the link in those emails or by contacting <a href="mailto:owner.frombedtobar@gmail.com">owner.frombedtobar@gmail.com</a>. The <a href="privacy">Privacy Policy</a> describes how subscription information is handled.</p>
       </section>
       <hr class="terms-divider" />
 
@@ -619,6 +622,14 @@
       </section>
     </div>
   </main>
+
+  <section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
+    <p class="newsletter-label">Stay Connected</p>
+    <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
+    <p class="newsletter-sub">No spam, no filler. Just seasonal recipes, what to plant this month, and the occasional tip that’ll make your next drink noticeably better.</p>
+    <div class="newsletter-mount" data-submit-label="Subscribe"></div>
+    <p class="newsletter-notice">By subscribing, you agree to receive a couple of emails a month with seasonal garden-to-glass recipes and growing notes. We use Kit to process subscriptions. You can unsubscribe at any time. See our <a href="privacy">Privacy Policy</a>.</p>
+  </section>
 
   <div class="site-tagline">
     <p><strong>From Bed to Bar</strong> · Rooted in the garden. Raised around the table.</p>
@@ -702,5 +713,6 @@
       });
     });
   </script>
+  <script src="newsletter.js" defer></script>
 </body>
 </html>

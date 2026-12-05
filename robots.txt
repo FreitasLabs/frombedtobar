@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /search
+Disallow: /thank-you
 
 Sitemap: https://frombedtobar.com/sitemap.xml

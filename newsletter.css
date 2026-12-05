@@ -1,0 +1,230 @@
+/* Shared newsletter styles. Form id and Kit script live in newsletter.js. */
+
+.newsletter-section {
+  text-align: center;
+  color: var(--ink, #1e160e);
+  margin: 0;
+}
+
+.newsletter-inline {
+  background: var(--parchment, #ede5d0);
+  padding: 5rem 1.75rem 4.25rem;
+}
+
+.newsletter-footer {
+  background: var(--linen, #faf7f2);
+  border-top: 1px solid rgba(59, 42, 26, 0.08);
+  padding: 2.75rem 1.5rem 2.5rem;
+}
+
+.newsletter-label {
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--moss, #4a5e3a);
+  margin: 0 0 0.75rem;
+}
+
+.newsletter-heading {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  line-height: 1.2;
+  color: var(--bark, #3b2a1a);
+  margin: 0 0 0.75rem;
+}
+
+.newsletter-inline .newsletter-heading {
+  font-size: clamp(2rem, 4vw, 2.85rem);
+}
+
+.newsletter-heading em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--moss, #4a5e3a);
+}
+
+.newsletter-sub {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: rgba(30, 22, 14, 0.78);
+  max-width: 36rem;
+  margin: 0 auto 1.75rem;
+}
+
+.newsletter-footer .newsletter-sub {
+  font-size: 0.98rem;
+  max-width: 34rem;
+  margin-bottom: 1.35rem;
+}
+
+.newsletter-mount {
+  max-width: 28rem;
+  margin: 0 auto;
+}
+
+.newsletter-notice {
+  font-family: "Lora", Georgia, serif;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: rgba(30, 22, 14, 0.78);
+  max-width: 36rem;
+  margin: 0.95rem auto 0;
+}
+
+.newsletter-notice a {
+  color: var(--moss, #4a5e3a);
+  text-underline-offset: 0.15em;
+}
+
+.newsletter-notice a:hover {
+  color: var(--bark, #3b2a1a);
+}
+
+.newsletter-visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.newsletter-section .formkit-form {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+.newsletter-section .formkit-fields {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: stretch !important;
+  max-width: 28rem !important;
+  margin: 0 auto !important;
+  border: 1px solid rgba(59, 42, 26, 0.28) !important;
+  background: #fff !important;
+  gap: 0 !important;
+}
+
+.newsletter-section .formkit-field {
+  position: relative;
+  flex: 1 1 12rem !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.newsletter-section .formkit-input {
+  font-family: "Lora", Georgia, serif !important;
+  font-size: 1rem !important;
+  line-height: 1.4 !important;
+  padding: 0.9rem 1.1rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  color: #1e160e !important;
+  width: 100% !important;
+  min-height: 48px !important;
+  box-sizing: border-box !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.newsletter-section .formkit-input::placeholder {
+  color: rgba(30, 22, 14, 0.45);
+}
+
+.newsletter-section .formkit-input:focus {
+  outline: 3px solid var(--moss, #4a5e3a) !important;
+  outline-offset: 0 !important;
+}
+
+.newsletter-section .formkit-submit {
+  flex: 0 0 auto !important;
+  background: var(--moss, #4a5e3a) !important;
+  color: var(--cream, #f5f0e8) !important;
+  font-family: "DM Mono", ui-monospace, monospace !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  padding: 0.9rem 1.35rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  min-height: 48px !important;
+}
+
+.newsletter-section .formkit-submit:hover {
+  background: var(--bark, #3b2a1a) !important;
+}
+
+.newsletter-section .formkit-submit:focus-visible {
+  outline: 3px solid var(--amber, #c9873a) !important;
+  outline-offset: 2px !important;
+}
+
+.newsletter-section .formkit-spinner {
+  display: none;
+}
+
+.newsletter-section .formkit-alert {
+  list-style: none;
+  margin: 0 auto 0.75rem;
+  padding: 0;
+  max-width: 28rem;
+  text-align: left;
+  font-family: "Lora", Georgia, serif;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #8a3a24;
+}
+
+.newsletter-section .formkit-alert:empty {
+  display: none !important;
+}
+
+.formkit-guarantee,
+.formkit-powered-by-convertkit-container {
+  display: none !important;
+}
+
+@media (max-width: 540px) {
+  .newsletter-inline {
+    padding: 3.5rem 1.25rem 3rem;
+  }
+
+  .newsletter-footer {
+    padding: 2.25rem 1.25rem 2rem;
+  }
+
+  .newsletter-section .formkit-fields {
+    flex-direction: column !important;
+    max-width: 100% !important;
+  }
+
+  .newsletter-section .formkit-field,
+  .newsletter-section .formkit-submit,
+  .newsletter-section .formkit-input {
+    width: 100% !important;
+    flex: 1 1 auto !important;
+  }
+}
+
+@media print {
+  .newsletter-section,
+  [class*="newsletter"] {
+    display: none !important;
+  }
+}
