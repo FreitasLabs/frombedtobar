@@ -11,7 +11,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding: 0 3.5rem;
+  padding: 0 2rem;
   height: 100px;
   background: rgba(245, 240, 232, 0.92);
   backdrop-filter: blur(8px);
@@ -30,8 +30,9 @@
 
 .site-nav .nav-logo img {
   display: block;
-  width: 84px;
-  height: 84px;
+  width: 300px;
+  height: auto;
+  aspect-ratio: 18 / 5;
   object-fit: contain;
 }
 
@@ -39,7 +40,7 @@
   display: flex;
   align-items: center;
   flex-wrap: nowrap;
-  gap: 2.25rem;
+  gap: 1.1rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -107,25 +108,8 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* One row once the eight labels fit. 1101–1240 is tightened so labels
-   do not wrap or collide with the logo. */
-@media (min-width: 1101px) and (max-width: 1240px) {
-  .site-nav {
-    padding: 0 1.5rem;
-  }
-
-  .site-nav .nav-links {
-    gap: 1.05rem;
-  }
-
-  .site-nav .nav-links a {
-    font-size: 0.72rem;
-    letter-spacing: 0.05em;
-  }
-}
-
-/* Tablet and phone: same collapsed menu, including 768–1100. */
-@media (max-width: 1100px) {
+/* Collapse navigation through 1300px to leave room for the horizontal logo. */
+@media (max-width: 1300px) {
   .site-nav .nav-hamburger {
     display: flex;
   }
@@ -187,8 +171,8 @@
   }
 
   .site-nav .nav-logo img {
-    width: 44px;
-    height: 44px;
+    width: min(216px, calc(100vw - 110px));
+    height: auto;
   }
 
   .site-nav .nav-links {
@@ -241,4 +225,17 @@
   .breadcrumb {
     display: none !important;
   }
+}
+
+/* The approved reverse logo is legible on all existing dark footers. */
+.footer-logo img {
+  display: block;
+  width: min(340px, 100%);
+  height: auto;
+  margin-inline: auto;
+  aspect-ratio: 18 / 5;
+}
+
+@media (max-width: 1300px) {
+  .site-nav .mint2be-return-nav { display: list-item; }
 }

@@ -2,7 +2,7 @@
   if (window.__fbbNavBound) return;
   window.__fbbNavBound = true;
 
-  var DESKTOP = window.matchMedia("(min-width: 1101px)");
+  var DESKTOP = window.matchMedia("(min-width: 1301px)");
 
   function init() {
     var hamburger = document.getElementById("navHamburger");
