@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Printable Herb Syrup Jar Labels | From Bed to Bar</title>
+  <meta name="description" content="Free printable jar labels for rosemary, thyme, lavender, basil, mint, and plum simple syrup. Keep-refrigerated notes match the recipe pages, with blank made-on and use-by lines." />
+  <link rel="canonical" href="https://frombedtobar.com/simple-syrup-jar-labels" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="From Bed to Bar" />
+  <meta property="og:title" content="Printable Herb Syrup Jar Labels | From Bed to Bar" />
+  <meta property="og:description" content="A letter-size sheet of jar labels for six garden syrups, with blank date lines and a keep-refrigerated note." />
+  <meta property="og:url" content="https://frombedtobar.com/simple-syrup-jar-labels" />
+  <meta property="og:image" content="https://frombedtobar.com/images/plum-simple-syrup-1600.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Printable Herb Syrup Jar Labels | From Bed to Bar" />
+  <meta name="twitter:description" content="A letter-size sheet of jar labels for six garden syrups, with blank date lines." />
+  <meta name="twitter:image" content="https://frombedtobar.com/images/plum-simple-syrup-1600.jpg" />
+  <meta name="theme-color" content="#4a5e3a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --cream: #f5f0e8;
+      --parchment: #ede5d0;
+      --bark: #3b2a1a;
+      --moss: #4a5e3a;
+      --sage: #7a9468;
+      --terracotta: #b85c38;
+      --amber: #c9873a;
+      --linen: #faf7f2;
+      --ink: #1e160e;
+    }
+    body {
+      font-family: "Lora", Georgia, serif;
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-top: 100px;
+    }
+    @media (max-width: 900px) { body { padding-top: 66px; } }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+    .skip-link {
+      position: absolute; top: -100%; left: 0; background: var(--bark); color: var(--cream);
+      padding: 0.75rem 1.5rem; z-index: 9999; font-family: "DM Mono", monospace;
+      font-size: 0.875rem; letter-spacing: 0.08em; text-decoration: none; text-transform: uppercase;
+    }
+    .skip-link:focus { top: 0; }
+
+    .label-intro { max-width: 760px; margin: 0 auto; padding: 1.75rem 1.5rem 0.5rem; }
+    .label-intro .kicker {
+      font-family: "DM Mono", monospace; font-size: 0.72rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: #a8502e; margin-bottom: 0.45rem;
+    }
+    .label-intro h1 {
+      font-family: "Playfair Display", serif; font-size: clamp(1.8rem, 3vw, 2.4rem);
+      color: var(--bark); line-height: 1.2; margin-bottom: 0.7rem;
+    }
+    .label-intro p { font-size: 1.02rem; line-height: 1.7; margin-bottom: 0.75rem; }
+    .label-intro a { color: #a8502e; }
+    .label-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1rem 0 0.4rem; }
+    .print-btn, .pdf-link {
+      font-family: "DM Mono", monospace; font-size: 0.75rem; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 0.55rem 1rem; cursor: pointer;
+      text-decoration: none; display: inline-block;
+    }
+    .print-btn { background: var(--moss); color: var(--cream); border: 1px solid var(--moss); }
+    .print-btn::before { content: "⎙ "; }
+    .pdf-link { background: transparent; color: var(--bark); border: 1px solid rgba(59,42,26,0.28); }
+    .print-btn:hover, .pdf-link:hover { background: var(--bark); color: var(--cream); border-color: var(--bark); }
+
+    .sheet-stage { padding: 1.25rem 1rem 3rem; }
+    .label-sheet {
+      width: 8.5in;
+      max-width: calc(100% - 1rem);
+      margin: 0 auto;
+      background: var(--cream);
+      color: var(--moss);
+      padding: 0.4in;
+      box-shadow: 0 12px 40px rgba(59,42,26,0.12);
+    }
+    .label-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(3, minmax(2.4in, 1fr));
+      gap: 0.18in;
+      min-height: 9.2in;
+    }
+    .jar-label {
+      border: 1.5pt solid var(--moss);
+      background: var(--cream);
+      color: var(--moss);
+      padding: 0.28in 0.26in 0.22in;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .jar-label-mark {
+      width: 0.78in;
+      height: 0.78in;
+      display: block;
+      margin: 0 auto 0.04in;
+    }
+    .jar-label h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 700;
+      font-size: 20pt;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: var(--moss);
+      margin: 0;
+    }
+    .jar-label-kind {
+      font-family: "Lora", Georgia, serif;
+      font-style: italic;
+      font-size: 11pt;
+      margin: 0.08in 0 0.12in;
+      color: var(--moss);
+    }
+    .jar-label-keep {
+      font-family: "Lora", Georgia, serif;
+      font-size: 9.5pt;
+      line-height: 1.35;
+      max-width: 22ch;
+      margin: 0 0 0.16in;
+      color: var(--moss);
+    }
+    .jar-label-line {
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      width: 100%;
+      max-width: 2.7in;
+      margin: 0.08in 0 0;
+      font-family: "Lora", Georgia, serif;
+      font-size: 9pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--moss);
+    }
+    .jar-label-line span:last-child {
+      flex: 1;
+      border-bottom: 0.6pt solid var(--moss);
+      min-height: 0.7em;
+    }
+    .jar-label-credit {
+      margin-top: auto;
+      padding-top: 0.14in;
+      font-family: "Lora", Georgia, serif;
+      font-size: 8pt;
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      color: var(--moss);
+    }
+
+    /* On a phone, show one readable label per row. Print stays a 2×3 letter sheet. */
+    @media (max-width: 700px) {
+      .label-sheet { width: auto; max-width: 100%; padding: 0.75rem; }
+      .label-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        min-height: 0;
+        gap: 0.75rem;
+      }
+      .jar-label { min-height: 2.7in; }
+    }
+
+    footer { background: var(--bark); padding: 2.75rem 3rem 2rem; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.25rem; }
+    .footer-brand { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.45rem; padding-bottom: 1.6rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-logo { display: block; }
+    .footer-tagline { font-family: "Lora", Georgia, serif; font-size: 0.9rem; font-style: italic; color: rgba(245,240,232,0.72); }
+    .footer-copy { font-family: "DM Mono", monospace; font-size: 0.68rem; letter-spacing: 0.1em; color: rgba(245,240,232,0.45); }
+    .footer-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .footer-group-heading { font-family: "DM Mono", monospace; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,240,232,0.4); margin-bottom: 0.85rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-group-links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-group-links a { font-family: "DM Mono", monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245,240,232,0.68); text-decoration: none; }
+    .footer-group-links a:hover { color: var(--sage); }
+    @media (max-width: 768px) {
+      footer { padding: 2.5rem 1.75rem 1.9rem; }
+      .footer-nav { gap: 1.25rem; }
+    }
+    @media (max-width: 480px) { .footer-nav { grid-template-columns: 1fr 1fr; } }
+
+    @media print {
+      @page { size: letter; margin: 0.4in; }
+      html, body {
+        background: #fff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .skip-link, .site-nav, .label-intro, footer, .newsletter-section { display: none !important; }
+      .sheet-stage { padding: 0; margin: 0; }
+      .label-sheet {
+        display: block !important;
+        width: auto;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        background: #f5f0e8 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .label-grid {
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: repeat(3, 3.12in) !important;
+        min-height: 0 !important;
+        height: 9.6in !important;
+        gap: 0.12in !important;
+      }
+      .label-sheet { width: auto !important; max-width: none !important; padding: 0 !important; }
+      .jar-label { min-height: 0 !important; height: 3.12in !important; padding: 0.12in 0.2in 0.1in !important; overflow: hidden; }
+      .jar-label-mark { width: 0.68in !important; height: 0.68in !important; margin-bottom: 0.02in !important; }
+      .jar-label h2 { font-size: 16pt !important; margin: 0 !important; }
+      .jar-label, .jar-label h2, .jar-label p, .jar-label-line {
+        color: #4a5e3a !important;
+        border-color: #4a5e3a !important;
+      }
+      .jar-label { background: #f5f0e8 !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="lifestyle-return.css?v=botanical-b1">
+  <link rel="stylesheet" href="nav.css?v=botanical-b1">
+  <script src="nav.js?v=botanical-b1" defer></script>
+  <link rel="icon" href="/favicon.ico?v=botanical-b1" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=botanical-b1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=botanical-b1">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=botanical-b1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=botanical-b1">
+  <link rel="manifest" href="/site.webmanifest?v=botanical-b1">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo"><img src="/images/brand/from-bed-to-bar-horizontal-v1.svg" alt="From Bed to Bar - home" width="1800" height="500" fetchpriority="high"></a>
+    <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navMenu" role="list">
+      <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="recipes">Recipes</a></li>
+      <li><a href="herb-hub">Harvest Hub</a></li>
+      <li><a href="garden-tips">Garden Tips</a></li>
+      <li><a href="planting-guide">Planting Guide</a></li>
+      <li><a href="bar-essentials">Bar Essentials</a></li>
+      <li><a href="blog" class="active" aria-current="true">Blog</a></li>
+      <li><a href="about">About</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="label-intro">
+    <p class="kicker"><a href="simple-syrup-gifts">Herb syrup gifts</a></p>
+    <h1>Printable jar labels</h1>
+    <p>Six labels, one for each syrup on the gift page. Every label says the same thing: keep refrigerated and use within 2 weeks. “Made on” and “use by” are blank so you can write the dates. Keep refrigerated. Use within 2 weeks, or freeze in ice cube trays for up to 6 months. Discard if it turns cloudy, bubbles, grows mold, or smells fermented. Print at 100% scale, on letter paper, and cut along the outside of each rectangle. These are not aligned to a particular sticker sheet.</p>
+    <p>Same sheet as a PDF, if the browser print dialog is fussy: <a href="simple-syrup-jar-labels.pdf">simple-syrup-jar-labels.pdf</a>.</p>
+    <div class="label-actions">
+      <button class="print-btn" type="button" onclick="window.print()">Print labels</button>
+      <a class="pdf-link" href="simple-syrup-jar-labels.pdf">Download PDF</a>
+    </div>
+  </main>
+
+  <div class="sheet-stage">
+    <article class="label-sheet" aria-label="Jar label sheet">
+      <div class="label-grid">
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Rosemary</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Thyme</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Lavender</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Basil</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Mint</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <svg class="jar-label-mark" viewBox="0 0 1000 1000" role="img" aria-label="From Bed to Bar" focusable="false"><g fill="#4a5e3a" color="#4a5e3a"><g transform="translate(149.804 120.000) scale(0.876586)"><path fill-rule="evenodd" d="M8.667,863.333C7.745,862.412 7.823,849.006 8.750,848.974C9.162,848.960 14.000,848.513 19.500,847.982C54.725,844.578 84.408,826.019 106.093,793.842C114.526,781.328 121.090,768.393 126.816,753.000C135.175,730.528 140.143,708.707 143.663,679.000C145.398,664.359 145.500,649.955 145.500,419.000L145.500,174.500 143.179,160.000C138.757,132.379 133.802,115.502 124.977,98.000C111.126,70.533 88.323,48.843 60.500,36.668C44.882,29.834 28.395,25.580 12.177,24.200C7.654,23.815 3.964,23.163 3.977,22.750C3.989,22.337 4.000,17.725 4.000,12.500L4.000,3.000 259.750,3.013C503.974,3.026 543.320,3.406 572.000,6.027C609.236,9.431 642.032,18.098 668.901,31.635C688.016,41.265 699.835,49.777 714.500,64.474C731.167,81.177 742.122,97.412 750.401,117.679C759.287,139.429 762.952,158.668 762.982,183.720C763.018,213.825 756.493,241.385 742.438,270.500C730.678,294.858 716.683,314.438 697.049,334.000C676.777,354.198 658.773,367.058 631.500,380.821C623.800,384.707 612.325,389.892 606.000,392.343C594.703,396.721 569.582,404.588 559.250,406.983C556.362,407.652 554.000,408.543 554.000,408.962C554.000,409.381 556.500,410.018 559.556,410.378C568.567,411.437 600.461,417.927 614.563,421.572C664.462,434.468 705.487,456.363 736.562,486.683C769.689,519.006 789.328,558.177 794.442,602.133C798.128,633.810 794.831,664.025 784.308,695.000C778.735,711.402 775.073,719.572 767.467,732.568C736.512,785.456 685.054,823.081 615.940,843.364C576.121,855.049 541.100,860.389 487.103,863.010C464.333,864.115 9.756,864.422 8.667,863.333Z M448.000,834.208C470.489,829.953 489.747,823.591 507.285,814.623C528.880,803.580 541.308,794.545 557.161,778.362C568.691,766.592 569.794,765.266 578.330,752.891C620.799,691.331 626.688,600.008 592.439,534.103C583.857,517.588 573.005,503.149 559.047,489.673C536.269,467.680 509.034,453.677 474.382,446.140C456.845,442.325 442.505,441.008 418.500,441.004C386.976,441.000 361.265,444.469 333.810,452.432C312.124,458.722 291.773,468.539 282.873,477.006L279.000,480.690 279.000,613.404C279.000,703.319 279.348,748.436 280.080,753.308C281.886,765.333 284.959,776.037 289.028,784.474C303.188,813.833 329.999,829.974 374.500,835.928C378.350,836.443 394.100,836.714 409.500,836.530C432.211,836.258 439.483,835.820 448.000,834.208Z M193.506,559.995C199.931,545.423 208.555,526.797 212.670,518.604C232.219,479.683 251.612,458.120 285.743,437.354C314.488,419.865 336.674,411.430 386.500,399.045C424.811,389.523 434.560,386.658 453.010,379.503C476.513,370.388 495.189,360.097 513.959,345.920C558.181,312.516 593.355,261.711 614.110,201.262C622.506,176.809 628.535,146.013 631.978,110.000C632.530,104.225 633.914,95.225 635.053,90.000C636.192,84.775 637.379,79.049 637.689,77.276L638.253,74.052 631.877,74.549C605.956,76.568 588.921,78.307 573.707,80.484C502.750,90.640 448.059,110.219 397.000,143.744C350.739,174.118 315.580,213.268 290.797,262.000C271.346,300.247 260.462,332.176 248.017,387.500C244.677,402.350 239.251,425.652 235.959,439.283L229.975,464.067 217.199,489.783C195.996,532.464 183.011,566.070 180.604,584.500C180.177,587.764 180.276,588.978 180.888,587.995C181.403,587.168 187.081,574.568 193.506,559.995Z"/></g></g></svg>
+          <h2>Plum</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-logo" href="/" aria-label="From Bed to Bar - home"><img src="/images/brand/from-bed-to-bar-horizontal-reverse-v1.svg" alt="From Bed to Bar" width="1800" height="500" loading="lazy"></a>
+        <span class="footer-tagline">Rooted in the garden. Raised around the table.</span>
+        <span class="footer-copy">&copy; 2026 FromBedtoBar.com</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Explore</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="/">Home</a></li>
+            <li><a href="recipes">Recipes</a></li>
+            <li><a href="herb-hub">Harvest Hub</a></li>
+            <li><a href="garden-tips">Garden Tips</a></li>
+            <li><a href="planting-guide">Planting Guide</a></li>
+            <li><a href="bar-essentials">Bar Essentials</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Guides</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="mint-guide">Mint Guide</a></li>
+            <li><a href="plum-guide">Plum Guide</a></li>
+            <li><a href="rosemary-guide">Rosemary Guide</a></li>
+            <li><a href="thyme-guide">Thyme Guide</a></li>
+            <li><a href="basil-guide">Basil Guide</a></li>
+            <li><a href="lavender-guide">Lavender Guide</a></li>
+            <li><a href="lemon-balm-guide">Lemon Balm Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Company</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="about">About</a></li>
+            <li><a href="blog">Blog</a></li>
+            <li><a href="disclaimer">Disclaimer</a></li>
+            <li><a href="terms">Terms</a></li>
+            <li><a href="privacy">Privacy</a></li>
+            <li><a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
