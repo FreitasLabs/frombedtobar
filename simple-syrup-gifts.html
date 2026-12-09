@@ -89,7 +89,7 @@
           {
             "@type": "HowToStep",
             "name": "Label and refrigerate",
-            "text": "Write the syrup, the day you made it, and a use-by date. Keep it refrigerated and use the window on that recipe: rosemary up to 3 weeks, thyme 3 to 4 weeks, lavender about 2 weeks, basil about 2 weeks, mint up to 3 weeks, plum 3 to 4 weeks. Hand the jar over cold."
+            "text": "Write the syrup, the day you made it, and a use-by date. Keep refrigerated. Use within 2 weeks, or freeze in ice cube trays for up to 6 months. Discard if it turns cloudy, bubbles, grows mold, or smells fermented. Hand the jar over cold."
           },
           {
             "@type": "HowToStep",
@@ -382,6 +382,12 @@
       padding: 1.35rem 1.3rem 1.45rem;
       margin-top: 0.4rem;
     }
+    .label-mock { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; margin: 1.1rem 0 0.15rem; }
+    .label-mock li { background: var(--cream); border: 1.5pt solid var(--moss); color: var(--moss); text-align: center; padding: 0.7rem 0.4rem 0.75rem; }
+    .label-mock img { width: 84px; height: 84px; object-fit: contain; display: block; margin: 0 auto 0.15rem; }
+    .label-mock strong { display: block; font-family: "Playfair Display", serif; font-size: 1.02rem; font-weight: 700; }
+    .label-mock span { display: block; font-family: "Lora", Georgia, serif; font-style: italic; font-size: 0.78rem; }
+    @media (max-width: 640px) { .label-mock { grid-template-columns: 1fr 1fr; } }
     .label-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
     .text-btn {
       font-family: "DM Mono", monospace;
@@ -469,14 +475,10 @@
         </p>
       </div>
     </div>
-    <h2>Fridge window</h2>
+    <h2>Fridge</h2>
     <ul class="print-card-ingredients">
-      <li><span class="print-card-qty">Rosemary</span> up to 3 weeks</li>
-      <li><span class="print-card-qty">Thyme</span> 3–4 weeks</li>
-      <li><span class="print-card-qty">Lavender</span> about 2 weeks</li>
-      <li><span class="print-card-qty">Basil</span> about 2 weeks</li>
-      <li><span class="print-card-qty">Mint</span> up to 3 weeks</li>
-      <li><span class="print-card-qty">Plum</span> 3–4 weeks</li>
+      <li><span class="print-card-qty">Every syrup</span> up to 2 weeks refrigerated</li>
+      <li><span class="print-card-qty">Freezer</span> up to 6 months in ice cube trays</li>
     </ul>
     <h2>Steps</h2>
     <ol class="print-card-steps">
@@ -549,36 +551,36 @@
       <div class="wrap">
         <p class="kicker">What to put in the jar</p>
         <h2 id="which-heading">Syrups that make good gifts</h2>
-        <p>Make the syrup from its own page. The fridge window below is the one already written there — we did not shorten it or stretch it for gifting. If a page offers a richer variation, that is a different syrup. These notes, and the labels, follow the standard recipe.</p>
+        <p>Make the syrup from its own page. Every jar follows the same fridge rule, including a richer 2:1 variation. These notes, and the labels, use that rule.</p>
         <ul class="syrup-list">
           <li>
             <h3><a href="recipe-rosemary-syrup">Rosemary simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within 3 weeks.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
             <p>The jar we give most often at Christmas. Piney, and still available from the bed in December if you cut lightly. It is the syrup in the cranberry highball and the morning spritz.</p>
           </li>
           <li>
             <h3><a href="recipe-thyme-syrup">Thyme simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within 3–4 weeks.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
             <p>Quiet and herbal, and more forgiving in the pot than rosemary. The recipe steeps 20–30 minutes. Taste as you go, then strain.</p>
           </li>
           <li>
             <h3><a href="recipe-lavender-syrup">Lavender simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within about 2 weeks.</p>
-            <p>A little floral, and easy to overdo. The recipe uses culinary lavender and a short steep, 10–15 minutes, stopped while it is soft rather than perfume-like. Give this one to someone who will open it soon.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
+            <p>A little floral, and easy to overdo. The recipe uses culinary lavender and a short steep, 10–15 minutes, stopped while it is soft rather than perfume-like. Keep the jar cold, and ask them to open it within 2 weeks.</p>
           </li>
           <li>
             <h3><a href="recipe-basil-syrup">Basil simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within about 2 weeks.</p>
-            <p>Bright summer in a jar. Genovese or sweet basil, steeped 20–30 minutes and pulled before it turns grassy. Same short fridge life as lavender, so do not let it sit in the gift pile.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
+            <p>Bright summer in a jar. Genovese or sweet basil, steeped 20–30 minutes and pulled before it turns grassy. Keep the jar cold, and ask them to open it within 2 weeks.</p>
           </li>
           <li>
             <h3><a href="recipe-mint-simple-syrup">Mint simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within 3 weeks.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
             <p>The useful one when the pot outruns the kitchen. A slight green tinge in the jar is normal and does not mean it has turned. Label the date anyway.</p>
           </li>
           <li>
             <h3><a href="recipe-plum-simple-syrup">Plum simple syrup</a></h3>
-            <p class="fridge">Keep refrigerated. Use within 3–4 weeks.</p>
+            <p class="fridge">Keep refrigerated. Use within 2 weeks.</p>
             <p>Jewel-toned, from the trees, and already the one the plum recipe suggests pouring into a small swing-top. About 2 cups from that batch, so one jar for someone else and a little left for the house is a fair split.</p>
           </li>
         </ul>
@@ -613,16 +615,9 @@
         </ol>
 
         <div class="keep-box">
-          <h3>Keep refrigerated. Use within…</h3>
-          <p>Write this on the jar, using the window for the syrup you actually made. The blank “use by” line on the label is for the calendar date.</p>
-          <ul>
-            <li>Rosemary — 3 weeks</li>
-            <li>Thyme — 3–4 weeks</li>
-            <li>Lavender — about 2 weeks</li>
-            <li>Basil — about 2 weeks</li>
-            <li>Mint — 3 weeks</li>
-            <li>Plum — 3–4 weeks</li>
-          </ul>
+          <h3>One rule for every jar</h3>
+          <p>Keep refrigerated. Use within 2 weeks, or freeze in ice cube trays for up to 6 months. Discard if it turns cloudy, bubbles, grows mold, or smells fermented.</p>
+          <p>The blank “use by” line on the label is for the calendar date. Write it from the day you made the syrup.</p>
         </div>
       </div>
     </section>
@@ -662,7 +657,15 @@
         <p class="kicker">Free printable</p>
         <h2 id="labels-heading">Jar labels</h2>
         <div class="label-panel">
-          <p>The label sheet has a rectangle for rosemary, thyme, lavender, basil, mint, and plum. Each one carries the fridge line from that recipe, a blank “made on,” a blank “use by,” and a small frombedtobar.com credit. Print at actual size and cut on the guides. There is a PDF of the same sheet if you would rather not print from the browser.</p>
+          <p>The label sheet has a rectangle for rosemary, thyme, lavender, basil, mint, and plum. Each one says keep refrigerated and use within 2 weeks, with a blank “made on,” a blank “use by,” and a small frombedtobar.com credit. Print at actual size and cut on the guides. There is a PDF of the same sheet if you would rather not print from the browser.</p>
+          <ul class="label-mock" aria-label="Label previews">
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Rosemary</strong><span>Use within 2 weeks</span></li>
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Thyme</strong><span>Use within 2 weeks</span></li>
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Lavender</strong><span>Use within 2 weeks</span></li>
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Basil</strong><span>Use within 2 weeks</span></li>
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Mint</strong><span>Use within 2 weeks</span></li>
+            <li><img src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="168" height="168"><strong>Plum</strong><span>Use within 2 weeks</span></li>
+          </ul>
           <p style="margin-top:0.75rem;">A jar on the counter is the same unfussy, at-home feeling we try to carry into <a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a>.</p>
           <div class="label-actions">
             <a class="text-btn" href="simple-syrup-jar-labels">Print the jar labels</a>
