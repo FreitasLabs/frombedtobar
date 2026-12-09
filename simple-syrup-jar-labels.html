@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Printable Herb Syrup Jar Labels | From Bed to Bar</title>
+  <meta name="description" content="Free printable jar labels for rosemary, thyme, lavender, basil, mint, and plum simple syrup. Keep-refrigerated notes match the recipe pages, with blank made-on and use-by lines." />
+  <link rel="canonical" href="https://frombedtobar.com/simple-syrup-jar-labels" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="From Bed to Bar" />
+  <meta property="og:title" content="Printable Herb Syrup Jar Labels | From Bed to Bar" />
+  <meta property="og:description" content="A letter-size sheet of jar labels for six garden syrups, with blank date lines and a keep-refrigerated note." />
+  <meta property="og:url" content="https://frombedtobar.com/simple-syrup-jar-labels" />
+  <meta property="og:image" content="https://frombedtobar.com/images/plum-simple-syrup-1600.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Printable Herb Syrup Jar Labels | From Bed to Bar" />
+  <meta name="twitter:description" content="A letter-size sheet of jar labels for six garden syrups, with blank date lines." />
+  <meta name="twitter:image" content="https://frombedtobar.com/images/plum-simple-syrup-1600.jpg" />
+  <meta name="theme-color" content="#4a5e3a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --cream: #f5f0e8;
+      --parchment: #ede5d0;
+      --bark: #3b2a1a;
+      --moss: #4a5e3a;
+      --sage: #7a9468;
+      --terracotta: #b85c38;
+      --amber: #c9873a;
+      --linen: #faf7f2;
+      --ink: #1e160e;
+    }
+    body {
+      font-family: "Lora", Georgia, serif;
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-top: 100px;
+    }
+    @media (max-width: 900px) { body { padding-top: 66px; } }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+    .skip-link {
+      position: absolute; top: -100%; left: 0; background: var(--bark); color: var(--cream);
+      padding: 0.75rem 1.5rem; z-index: 9999; font-family: "DM Mono", monospace;
+      font-size: 0.875rem; letter-spacing: 0.08em; text-decoration: none; text-transform: uppercase;
+    }
+    .skip-link:focus { top: 0; }
+
+    .label-intro { max-width: 760px; margin: 0 auto; padding: 1.75rem 1.5rem 0.5rem; }
+    .label-intro .kicker {
+      font-family: "DM Mono", monospace; font-size: 0.72rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: #a8502e; margin-bottom: 0.45rem;
+    }
+    .label-intro h1 {
+      font-family: "Playfair Display", serif; font-size: clamp(1.8rem, 3vw, 2.4rem);
+      color: var(--bark); line-height: 1.2; margin-bottom: 0.7rem;
+    }
+    .label-intro p { font-size: 1.02rem; line-height: 1.7; margin-bottom: 0.75rem; }
+    .label-intro a { color: #a8502e; }
+    .label-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1rem 0 0.4rem; }
+    .print-btn, .pdf-link {
+      font-family: "DM Mono", monospace; font-size: 0.75rem; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 0.55rem 1rem; cursor: pointer;
+      text-decoration: none; display: inline-block;
+    }
+    .print-btn { background: var(--moss); color: var(--cream); border: 1px solid var(--moss); }
+    .print-btn::before { content: "⎙ "; }
+    .pdf-link { background: transparent; color: var(--bark); border: 1px solid rgba(59,42,26,0.28); }
+    .print-btn:hover, .pdf-link:hover { background: var(--bark); color: var(--cream); border-color: var(--bark); }
+
+    .sheet-stage { padding: 1.25rem 1rem 3rem; }
+    .label-sheet {
+      width: 8.5in;
+      max-width: calc(100% - 1rem);
+      margin: 0 auto;
+      background: var(--cream);
+      color: var(--moss);
+      padding: 0.4in;
+      box-shadow: 0 12px 40px rgba(59,42,26,0.12);
+    }
+    .label-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(3, minmax(2.4in, 1fr));
+      gap: 0.18in;
+      min-height: 9.2in;
+    }
+    .jar-label {
+      border: 1.5pt solid var(--moss);
+      background: var(--cream);
+      color: var(--moss);
+      padding: 0.28in 0.26in 0.22in;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .jar-label-mark {
+      width: 0.42in;
+      height: 0.42in;
+      object-fit: contain;
+      margin-bottom: 0.12in;
+    }
+    .jar-label h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 700;
+      font-size: 20pt;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: var(--moss);
+      margin: 0;
+    }
+    .jar-label-kind {
+      font-family: "Lora", Georgia, serif;
+      font-style: italic;
+      font-size: 11pt;
+      margin: 0.08in 0 0.12in;
+      color: var(--moss);
+    }
+    .jar-label-keep {
+      font-family: "Lora", Georgia, serif;
+      font-size: 9.5pt;
+      line-height: 1.35;
+      max-width: 22ch;
+      margin: 0 0 0.16in;
+      color: var(--moss);
+    }
+    .jar-label-line {
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      width: 100%;
+      max-width: 2.7in;
+      margin: 0.08in 0 0;
+      font-family: "Lora", Georgia, serif;
+      font-size: 9pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--moss);
+    }
+    .jar-label-line span:last-child {
+      flex: 1;
+      border-bottom: 0.6pt solid var(--moss);
+      min-height: 0.7em;
+    }
+    .jar-label-credit {
+      margin-top: auto;
+      padding-top: 0.14in;
+      font-family: "Lora", Georgia, serif;
+      font-size: 8pt;
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      color: var(--moss);
+    }
+
+    /* On a phone, show one readable label per row. Print stays a 2×3 letter sheet. */
+    @media (max-width: 700px) {
+      .label-sheet { width: auto; max-width: 100%; padding: 0.75rem; }
+      .label-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        min-height: 0;
+        gap: 0.75rem;
+      }
+      .jar-label { min-height: 2.7in; }
+    }
+
+    footer { background: var(--bark); padding: 2.75rem 3rem 2rem; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.25rem; }
+    .footer-brand { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.45rem; padding-bottom: 1.6rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-logo { display: block; }
+    .footer-tagline { font-family: "Lora", Georgia, serif; font-size: 0.9rem; font-style: italic; color: rgba(245,240,232,0.72); }
+    .footer-copy { font-family: "DM Mono", monospace; font-size: 0.68rem; letter-spacing: 0.1em; color: rgba(245,240,232,0.45); }
+    .footer-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .footer-group-heading { font-family: "DM Mono", monospace; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,240,232,0.4); margin-bottom: 0.85rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-group-links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-group-links a { font-family: "DM Mono", monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245,240,232,0.68); text-decoration: none; }
+    .footer-group-links a:hover { color: var(--sage); }
+    @media (max-width: 768px) {
+      footer { padding: 2.5rem 1.75rem 1.9rem; }
+      .footer-nav { gap: 1.25rem; }
+    }
+    @media (max-width: 480px) { .footer-nav { grid-template-columns: 1fr 1fr; } }
+
+    @media print {
+      @page { size: letter; margin: 0.4in; }
+      html, body {
+        background: #fff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .skip-link, .site-nav, .label-intro, footer, .newsletter-section { display: none !important; }
+      .sheet-stage { padding: 0; margin: 0; }
+      .label-sheet {
+        display: block !important;
+        width: auto;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        background: #f5f0e8 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .label-grid {
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: repeat(3, minmax(2.4in, 1fr)) !important;
+        min-height: 9.6in !important;
+        gap: 0.16in !important;
+      }
+      .label-sheet { width: auto !important; max-width: none !important; padding: 0 !important; }
+      .jar-label { min-height: 0 !important; }
+      .jar-label, .jar-label h2, .jar-label p, .jar-label-line {
+        color: #4a5e3a !important;
+        border-color: #4a5e3a !important;
+      }
+      .jar-label { background: #f5f0e8 !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="lifestyle-return.css?v=botanical-b1">
+  <link rel="stylesheet" href="nav.css?v=botanical-b1">
+  <script src="nav.js?v=botanical-b1" defer></script>
+  <link rel="icon" href="/favicon.ico?v=botanical-b1" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=botanical-b1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=botanical-b1">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=botanical-b1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=botanical-b1">
+  <link rel="manifest" href="/site.webmanifest?v=botanical-b1">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo"><img src="/images/brand/from-bed-to-bar-horizontal-v1.svg" alt="From Bed to Bar - home" width="1800" height="500" fetchpriority="high"></a>
+    <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navMenu" role="list">
+      <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="recipes">Recipes</a></li>
+      <li><a href="herb-hub">Harvest Hub</a></li>
+      <li><a href="garden-tips">Garden Tips</a></li>
+      <li><a href="planting-guide">Planting Guide</a></li>
+      <li><a href="bar-essentials">Bar Essentials</a></li>
+      <li><a href="blog" class="active" aria-current="true">Blog</a></li>
+      <li><a href="about">About</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="label-intro">
+    <p class="kicker"><a href="simple-syrup-gifts">Herb syrup gifts</a></p>
+    <h1>Printable jar labels</h1>
+    <p>Six labels, one for each syrup on the gift page. The fridge line matches that recipe. “Made on” and “use by” are blank so you can write the dates. Print at 100% scale, on letter paper, and cut along the outside of each rectangle. These are not aligned to a particular sticker sheet.</p>
+    <p>Same sheet as a PDF, if the browser print dialog is fussy: <a href="simple-syrup-jar-labels.pdf">simple-syrup-jar-labels.pdf</a>.</p>
+    <div class="label-actions">
+      <button class="print-btn" type="button" onclick="window.print()">Print labels</button>
+      <a class="pdf-link" href="simple-syrup-jar-labels.pdf">Download PDF</a>
+    </div>
+  </main>
+
+  <div class="sheet-stage">
+    <article class="label-sheet" aria-label="Jar label sheet">
+      <div class="label-grid">
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Rosemary</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 3 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Thyme</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 3–4 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Lavender</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within about 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Basil</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within about 2 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Mint</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 3 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+        <section class="jar-label">
+          <img class="jar-label-mark" src="/images/brand/from-bed-to-bar-icon-v1.svg" alt="" width="40" height="40">
+          <h2>Plum</h2>
+          <p class="jar-label-kind">Simple Syrup</p>
+          <p class="jar-label-keep">Keep refrigerated. Use within 3–4 weeks.</p>
+          <p class="jar-label-line"><span>Made on</span><span></span></p>
+          <p class="jar-label-line"><span>Use by</span><span></span></p>
+          <p class="jar-label-credit">frombedtobar.com</p>
+        </section>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-logo" href="/" aria-label="From Bed to Bar - home"><img src="/images/brand/from-bed-to-bar-horizontal-reverse-v1.svg" alt="From Bed to Bar" width="1800" height="500" loading="lazy"></a>
+        <span class="footer-tagline">Rooted in the garden. Raised around the table.</span>
+        <span class="footer-copy">&copy; 2026 FromBedtoBar.com</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Explore</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="/">Home</a></li>
+            <li><a href="recipes">Recipes</a></li>
+            <li><a href="herb-hub">Harvest Hub</a></li>
+            <li><a href="garden-tips">Garden Tips</a></li>
+            <li><a href="planting-guide">Planting Guide</a></li>
+            <li><a href="bar-essentials">Bar Essentials</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Guides</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="mint-guide">Mint Guide</a></li>
+            <li><a href="plum-guide">Plum Guide</a></li>
+            <li><a href="rosemary-guide">Rosemary Guide</a></li>
+            <li><a href="thyme-guide">Thyme Guide</a></li>
+            <li><a href="basil-guide">Basil Guide</a></li>
+            <li><a href="lavender-guide">Lavender Guide</a></li>
+            <li><a href="lemon-balm-guide">Lemon Balm Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3 class="footer-group-heading">Company</h3>
+          <ul class="footer-group-links" role="list">
+            <li><a href="about">About</a></li>
+            <li><a href="blog">Blog</a></li>
+            <li><a href="disclaimer">Disclaimer</a></li>
+            <li><a href="terms">Terms</a></li>
+            <li><a href="privacy">Privacy</a></li>
+            <li><a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
