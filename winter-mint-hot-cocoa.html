@@ -340,12 +340,28 @@
     /* Print layout lives in print-card.css. The screen page is not what prints. */
   
 
-    .recipe-photo { margin: 0; background: var(--bark); }
+    .recipe-photo {
+      margin: 1.25rem auto;
+      width: min(800px, calc(100% - 3rem));
+      background: transparent;
+    }
     .recipe-photo picture, .recipe-photo img {
       display: block;
       width: 100%;
-      max-height: 72vh;
+      height: auto;
+      max-height: 480px;
       object-fit: cover;
+      object-position: center 42%;
+      background: var(--bark);
+    }
+    @media (max-width: 768px) {
+      .recipe-photo {
+        margin: 1rem auto;
+        width: min(800px, calc(100% - 2rem));
+      }
+      .recipe-photo picture, .recipe-photo img {
+        max-height: min(360px, 45svh);
+      }
     }
 
     .test-note {
