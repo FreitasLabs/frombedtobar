@@ -57,7 +57,7 @@
           { "@type": "HowToSupply", "name": "Ripe or near-ripe plums from the tree" },
           { "@type": "HowToSupply", "name": "Canning jars with new lids and bands" },
           { "@type": "HowToSupply", "name": "Large heavy-bottomed pot or Dutch oven" },
-          { "@type": "HowToSupply", "name": "Water-bath canner" },
+          { "@type": "HowToSupply", "name": "The canner named in the tested recipe you are following" },
           { "@type": "HowToSupply", "name": "Fine mesh strainer" }
         ],
         "step": [
@@ -65,7 +65,7 @@
           { "@type": "HowToStep", "name": "Wash and sort", "text": "Wash plums under cold running water. Sort out any fruit with signs of brown rot, insect damage, or mold. Even a small amount of diseased fruit can affect the flavor and safety of the whole batch." },
           { "@type": "HowToStep", "name": "Pit and prepare", "text": "Cut plums in half along the crease and twist to separate. Remove the pit. Japanese plums are freestone and the pit lifts out cleanly; European plums may be clingstone and require cutting around the pit." },
           { "@type": "HowToStep", "name": "Choose your preservation method", "text": "Decide immediately whether fruit will become jam, syrup, frozen whole, or something else. This determines your next steps. Syrup and jam need to be made the same day; whole pitted fruit can be frozen for later processing." },
-          { "@type": "HowToStep", "name": "Choose a tested method", "text": "Plums are high-acid fruit (pH below 4.6). Water-bath canning belongs only to a current USDA-tested recipe, using that recipe's processing time adjusted for altitude. The plum jam recipe on this site is a refrigerator or freezer jam, not a canning recipe." }
+          { "@type": "HowToStep", "name": "Follow one tested canning recipe", "text": "For shelf-stable jars, follow one tested recipe for the exact product, jar size, canner type, and elevation, from start to finish. Do not mix processing times between recipes. The National Center for Home Food Preservation recipe for plums, halved or whole, includes tested water-bath and pressure-canning options: https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/ . Its plum jam without added pectin has its own altitude table: https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/ . Stephanie's family jam on this site is a refrigerator or freezer recipe, not a canning recipe: https://frombedtobar.com/preserves-plum-jam" }
         ]
       },
       {
@@ -73,18 +73,17 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I water-bath can plums safely?",
+            "name": "Can I can plums safely?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, when you follow a current tested recipe. Plums are a high-acid fruit with a natural pH well below 4.6, the threshold that makes water-bath canning possible without added acidifiers. Plum butter and halved plums in light syrup can be water-bath canned from a current USDA-tested recipe, with processing time adjusted for altitude. Pressure canning is not required for those tested plum products. The homemade plum jam recipe on this site is a refrigerator or freezer jam, not a canning recipe. If you want jars you can store in the pantry, follow the National Center for Home Food Preservation's tested plum jam recipe from start to finish, including its altitude guidance: https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/"
-            }
+              "text": "Yes, when you follow one tested recipe for the exact product, jar size, canner type, and elevation, from start to finish. Do not mix processing times between recipes. The National Center for Home Food Preservation recipe for plums, halved or whole, includes tested water-bath and pressure-canning options: https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/ . Its plum jam without added pectin has its own altitude table: https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/ . Stephanie's family jam on this site is a refrigerator or freezer recipe, not a canning recipe: https://frombedtobar.com/preserves-plum-jam" }
           },
           {
             "@type": "Question",
             "name": "How long does homemade plum jam last?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Keep this jam refrigerated or freeze it for later. This recipe isn't intended for shelf-stable canning. If you want jars you can store in the pantry, follow the National Center for Home Food Preservation's tested plum jam recipe from start to finish, including its altitude guidance: https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/"
+              "text": "Keep Stephanie's family jam refrigerated, or freeze it for later. That recipe is not for shelf-stable canning: https://frombedtobar.com/preserves-plum-jam . If you want jars for the pantry, follow the National Center for Home Food Preservation's plum jam without added pectin from start to finish. That recipe has its own altitude table: https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/"
             }
           },
           {
@@ -252,6 +251,7 @@
     .canning-num { font-family: "DM Mono", monospace; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--plum-accent); padding-top: 0.15rem; }
     .canning-body h3 { font-family: "Playfair Display", serif; font-size: 1rem; font-weight: 700; color: var(--bark); margin-bottom: 0.4rem; }
     .canning-body p { font-size: 0.93rem; line-height: 1.75; color: rgba(30,22,14,0.75); }
+    .canning-body a, .safety-box a, .tip-box a, .faq-answer a { color: var(--terracotta); text-decoration: underline; }
 
     /* ── FAQ ── */
     .faq-list { display: flex; flex-direction: column; max-width: 780px; }
@@ -535,7 +535,7 @@
   <a href="#when-to-harvest" class="jump-link">When to Harvest</a>
   <a href="#processing" class="jump-link">Processing</a>
   <a href="#preservation" class="jump-link">Preservation Methods</a>
-  <a href="#canning" class="jump-link">Canning Safety</a>
+  <a href="#canning-safety" class="jump-link">Canning Safety</a>
   <a href="#what-to-make" class="jump-link">What to Make</a>
   <a href="#faq" class="jump-link">FAQ</a>
 </div>
@@ -693,48 +693,56 @@
 </section>
 
 <!-- ── CANNING SAFETY ── -->
-<section class="content-section" id="canning">
+<section class="content-section" id="canning-safety">
+  <div id="canning"></div>
   <p class="section-eyebrow">Safety first</p>
   <h2 class="section-title">Canning Safety for Plum Products</h2>
-  <p class="section-intro">Plums are a naturally high-acid fruit — their pH sits well below 4.6, which is why tested plum products can be water-bath canned without additional acidifiers. The plum jam recipe on this site is not one of those canned recipes. Keep that jam refrigerated or freeze it for later. If you want jars for the pantry, use a current tested recipe from start to finish.</p>
+  <p class="section-intro">If you want jars for the pantry, follow one tested recipe for the exact product you are making — the same jar size, the same kind of canner, and your elevation — from the first step to the last. Don't borrow a processing time from a different recipe. A time that belongs to jam does not belong to halved plums, and the other way around.</p>
 
   <div class="safety-box">
     <div class="safety-label">Important safety note</div>
-    <p>Always use a tested, current recipe from a trusted source — the USDA Complete Guide to Home Canning, the National Center for Home Food Preservation (nchfp.uga.edu), or Ball's Blue Book. Recipe ratios are tested for safety, not just flavor. Substituting ingredients or changing ratios can affect the pH and compromise safety.</p>
-    <p>This guide provides general information about plum preservation. For specific processing times and jar sizes, always defer to a current USDA-tested recipe adjusted for your altitude.</p>
+    <p><a href="/preserves-plum-jam">Stephanie's family jam</a> is a refrigerator or freezer recipe, not a canning recipe. Cook it, then keep it in the fridge or the freezer. It is not a stand-in for a tested canning recipe.</p>
+    <p>For shelf-stable jars, stay with one current tested recipe. The two National Center for Home Food Preservation recipes below are separate. Pick the one that matches what is going in the jar, and follow that page all the way through.</p>
   </div>
 
   <div class="canning-steps">
     <div class="canning-step">
       <div class="canning-num">Rule 1</div>
       <div class="canning-body">
-        <h3>Use only water-bath canning — no pressure canner needed</h3>
-        <p>Plums have a natural pH of approximately 2.8 to 4.0 — well below the 4.6 threshold that makes water-bath canning possible for a tested recipe. You do not need a pressure canner for tested plum butter or halved plums in syrup. The plum jam recipe on this site is a refrigerator or freezer jam, not a canning recipe. Any recipe that calls for pressure canning plum products should be viewed with suspicion — it's not necessary and may indicate an untested recipe.</p>
+        <h3>Stay with one tested recipe</h3>
+        <p>Read the recipe for your product, your jar size, your canner, and your elevation before you start, then follow it from start to finish. Don't mix a processing time from one recipe with the ingredients, jar size, or canner from another. If your kitchen doesn't match the recipe in front of you, use the tested directions for that exact setup.</p>
       </div>
     </div>
     <div class="canning-step">
       <div class="canning-num">Rule 2</div>
+      <div class="canning-body">
+        <h3>Halved or whole plums</h3>
+        <p>The National Center for Home Food Preservation's recipe for <a href="https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/">plums, halved or whole</a>, includes tested water-bath and pressure-canning options. Use the option that matches your jar and your canner, and follow that page through.</p>
+      </div>
+    </div>
+    <div class="canning-step">
+      <div class="canning-num">Rule 3</div>
+      <div class="canning-body">
+        <h3>Plum jam without added pectin</h3>
+        <p>Pantry jam is a different recipe. The National Center for Home Food Preservation's <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">plum jam without added pectin</a> has its own altitude table. Use that table only with that jam recipe. Don't carry those times over to halved or whole plums.</p>
+      </div>
+    </div>
+    <div class="canning-step">
+      <div class="canning-num">Rule 4</div>
       <div class="canning-body">
         <h3>Use new lids every time</h3>
         <p>Canning bands can be reused if they're not rusted or bent. Lids cannot — the sealing compound degrades after one use and a reused lid is unlikely to seal reliably. This is not an area to economize. Lids cost less than a dollar each; a failed seal costs you the entire batch.</p>
       </div>
     </div>
     <div class="canning-step">
-      <div class="canning-num">Rule 3</div>
-      <div class="canning-body">
-        <h3>Adjust for altitude</h3>
-        <p>Standard processing times assume sea level. Above 1,000 feet, water boils at a lower temperature and you need longer processing to achieve the same heat penetration. For altitudes between 1,001 and 3,000 feet, add 5 minutes to the processing time. Between 3,001 and 6,000 feet, add 10 minutes. Above 6,000 feet, add 15 minutes. Confirm with current USDA guidelines — altitude adjustments are specific to product type.</p>
-      </div>
-    </div>
-    <div class="canning-step">
-      <div class="canning-num">Rule 4</div>
+      <div class="canning-num">Rule 5</div>
       <div class="canning-body">
         <h3>Check every seal before storing</h3>
         <p>After the jars have cooled 12 to 24 hours, check each lid: press the center — it should not flex. Remove the band and try to lift the lid with your fingertips — a sealed lid won't budge. Tap with a spoon — a sealed jar rings clearly; an unsealed jar sounds dull. Any jar that fails the seal test goes in the refrigerator and gets used within a week, or is reprocessed within 24 hours with a new lid.</p>
       </div>
     </div>
     <div class="canning-step">
-      <div class="canning-num">Rule 5</div>
+      <div class="canning-num">Rule 6</div>
       <div class="canning-body">
         <h3>Discard any jar that seems off</h3>
         <p>Before opening a sealed jar from a tested canning recipe, check for: a bulging or unsealed lid, spurting liquid when opened, an off or fermented smell, mold, or unusual texture. Discard any jar showing these signs without tasting — do not taste-test a jar you suspect. When in doubt, throw it out. That check is for a jar that was processed with a tested recipe. It does not make an untested jam shelf-stable.</p>
@@ -743,8 +751,8 @@
   </div>
 
   <div class="tip-box">
-    <div class="tip-box-label">On the USDA guidelines</div>
-    <p>Home canning recommendations are updated periodically as new safety research becomes available. The <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">National Center for Home Food Preservation's tested plum jam recipe</a> is the one to follow for jars you can store in the pantry, from start to finish, including its altitude guidance. The jam recipe on this site is not that recipe.</p>
+    <div class="tip-box-label">On tested recipes</div>
+    <p>Home canning advice changes as the research does. For jars you will store on a shelf, start from the current tested recipe for that product and read it before you heat the canner. <a href="https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/">Plums, halved or whole</a>, includes tested water-bath and pressure-canning options. <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">Plum jam without added pectin</a> has its own altitude table. <a href="/preserves-plum-jam">Stephanie's family jam</a> stays in the refrigerator or the freezer. It is not a canning recipe.</p>
   </div>
 </section>
 
@@ -793,12 +801,12 @@
   <h2 class="section-title">Harvest &amp; Preservation FAQ</h2>
   <div class="faq-list">
     <div class="faq-item">
-      <button class="faq-question" aria-expanded="false" aria-controls="faq-1"><span>Can I water-bath can plums safely?</span><span class="faq-icon">+</span></button>
-      <div class="faq-answer" id="faq-1" hidden><p>Yes, when you follow a current tested recipe. Plums are a high-acid fruit with a natural pH well below 4.6 — the threshold that makes water-bath canning possible without added acidifiers. Plum butter and halved plums in light syrup can be water-bath canned from a current USDA-tested recipe, with processing time adjusted for altitude. Pressure canning is not required for those tested plum products. The homemade plum jam recipe on this site is a refrigerator or freezer jam, not a canning recipe. If you want jars you can store in the pantry, follow the <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">National Center for Home Food Preservation's tested plum jam recipe</a> from start to finish, including its altitude guidance.</p></div>
+      <button class="faq-question" aria-expanded="false" aria-controls="faq-1"><span>Can I can plums safely?</span><span class="faq-icon">+</span></button>
+      <div class="faq-answer" id="faq-1" hidden><p>Yes, when you follow one tested recipe for the exact product, jar size, canner type, and elevation, from start to finish. Don't mix processing times between recipes. The National Center for Home Food Preservation's recipe for <a href="https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/">plums, halved or whole</a>, includes tested water-bath and pressure-canning options. Its <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">plum jam without added pectin</a> has its own altitude table. <a href="/preserves-plum-jam">Stephanie's family jam</a> is a refrigerator or freezer recipe, not a canning recipe.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-question" aria-expanded="false" aria-controls="faq-2"><span>How long does homemade plum jam last?</span><span class="faq-icon">+</span></button>
-      <div class="faq-answer" id="faq-2" hidden><p>Keep this jam refrigerated or freeze it for later. This recipe isn't intended for shelf-stable canning. If you want jars you can store in the pantry, follow the <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">National Center for Home Food Preservation's tested plum jam recipe</a> from start to finish, including its altitude guidance.</p></div>
+      <div class="faq-answer" id="faq-2" hidden><p>Keep <a href="/preserves-plum-jam">Stephanie's family jam</a> refrigerated, or freeze it for later. That recipe is not for shelf-stable canning. If you want jars for the pantry, follow the National Center for Home Food Preservation's <a href="https://nchfp.uga.edu/how/make-jam-jelly/jams/plum-jam-without-pectin/">plum jam without added pectin</a> from start to finish. That recipe has its own altitude table.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-question" aria-expanded="false" aria-controls="faq-3"><span>Can I freeze plums without processing them first?</span><span class="faq-icon">+</span></button>
