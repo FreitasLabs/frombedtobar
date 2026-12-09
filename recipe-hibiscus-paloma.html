@@ -122,35 +122,13 @@
     :root { --cream: #f5f0e8; --parchment: #ede5d0; --bark: #3b2a1a; --moss: #4a5e3a; --sage: #7a9468; --terracotta: #b85c38; --amber: #c9873a; --linen: #faf7f2; --ink: #1e160e; }
     html { scroll-behavior: smooth; }
     body { font-family: "Lora", Georgia, serif; background: var(--linen); color: var(--ink); overflow-x: hidden; }
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0 3.5rem;
-      height: 100px;
-      background: rgba(245,240,232,0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(59,42,26,0.12);
-    }
-    .nav-logo { text-decoration: none; display: flex; align-items: center; }
-    .nav-logo img { height: 84px; width: 84px; object-fit: contain; }
-    .nav-links { display: flex; gap: 2.25rem; list-style: none; flex-wrap: wrap; }
-    .nav-links a {
-      font-family: "DM Mono", monospace;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--bark);
-      text-decoration: none;
-      opacity: 0.82;
-      transition: opacity 0.2s;
-    }
-    .nav-links a:hover { opacity: 1; }
-    .nav-links a.active { opacity: 1; border-bottom: 2px solid var(--terracotta); padding-bottom: 2px; }
+    
+    
+    
+    
+    
+    
+    
     .recipe-hero { padding: 8rem 5rem 4rem; position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
     .recipe-hero::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, transparent, transparent 18px, rgba(255,255,255,0.025) 18px, rgba(255,255,255,0.025) 19px); }
     .hero-back { font-family: "DM Mono", monospace; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(245,240,232,0.72); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; margin-bottom: 1.5rem; transition: color 0.2s; }
@@ -222,11 +200,11 @@
     .site-tagline { background: var(--moss); padding: 1.25rem 3rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.08); }
     .site-tagline p { font-family: "DM Mono", monospace; font-size: 0.78rem; letter-spacing: 0.05em; line-height: 1.75; color: rgba(245,240,232,0.88); }
     .site-tagline strong { color: var(--amber); }
-    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-    .nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--bark); transition: all 0.3s; }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    
+    
+    
+    
+    
     .faq-section { background: var(--linen); padding: 4rem 3rem; border-top: 1px solid rgba(59,42,26,0.1); }
     .faq-inner { max-width: 780px; margin: 0 auto; }
     .faq-eyebrow { font-family: "DM Mono", monospace; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 0.75rem; }
@@ -242,21 +220,11 @@
     .faq-answer { padding: 0 0 1.25rem; }
     .faq-answer p { font-family: "Lora", Georgia, serif; font-size: 0.97rem; line-height: 1.85; color: rgba(30,22,14,0.78); }
 
-
-
-
-
-
-
-
-
-
-
     @media (max-width: 900px) {
-      nav { padding: 0 1.5rem; height: 66px; }
-      .nav-logo img { height: 44px; width: 44px; }
-      .nav-links { gap: 1.5rem; }
-      .nav-links a { font-size: 0.82rem; font-weight: 400; letter-spacing: 0.1em; opacity: 0.85; }
+      
+      
+      
+      
       .recipe-hero { grid-template-columns: 1fr; padding: 7rem 1.75rem 3rem; gap: 2rem; }
       .jump-nav { padding: 1rem 1.75rem; }
       .content-section { padding: 3rem 1.75rem; }
@@ -264,13 +232,7 @@
       .faq-section { padding: 3rem 1.75rem; }
 
     }
-    @media (max-width: 768px) {
-      .nav-hamburger { display: flex; }
-      .nav-links { display: none; position: fixed; top: 66px; left: 0; right: 0; background: rgba(245,240,232,0.98); backdrop-filter: blur(8px); flex-direction: column; gap: 0; border-bottom: 1px solid rgba(59,42,26,0.12); z-index: 99; padding: 0.5rem 0; }
-      .nav-links.open { display: flex; }
-      .nav-links li { width: 100%; }
-      .nav-links a { display: block; padding: 0.9rem 2rem; font-size: 0.82rem; opacity: 1; border-bottom: 1px solid rgba(59,42,26,0.06); }
-    }
+    
 
     /* ── SCREEN READER ONLY UTILITY ── */
     .sr-only {
@@ -322,15 +284,8 @@
       outline-offset: 3px;
     }
 
-
-
-    /* ── NAV TOUCH TARGET (min 44px, WCAG 2.5.5) ── */
-    @media (min-width: 769px) {
-      .nav-links a {
-        padding: 0.75rem 0;
-        display: inline-block;
-      }
-    }
+    
+    
     /* ── PREFERS REDUCED MOTION ── */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -378,6 +333,8 @@
   <link rel="stylesheet" href="lifestyle-return.css">
   <link rel="stylesheet" href="newsletter.css">
   <link rel="stylesheet" href="print-card.css">
+  <link rel="stylesheet" href="nav.css">
+  <script src="nav.js" defer></script>
 </head>
 <body>
   <article class="print-card">
@@ -419,24 +376,21 @@
     <p class="print-card-url">frombedtobar.com/recipe-hibiscus-paloma</p>
   </article>
 
-
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<nav aria-label="Main navigation">
-  <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"  loading="lazy"></a>
-  <button class="nav-hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+<nav class="site-nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"></a>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="navMenu" role="list">
     <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
     <li><a href="/">Home</a></li>
-    <li><a href="recipes">Recipes</a></li>
+    <li><a href="recipes" class="active" aria-current="true">Recipes</a></li>
     <li><a href="herb-hub">Harvest Hub</a></li>
     <li><a href="garden-tips">Garden Tips</a></li>
     <li><a href="planting-guide">Planting Guide</a></li>
     <li><a href="bar-essentials">Bar Essentials</a></li>
     <li><a href="blog">Blog</a></li>
     <li><a href="about">About</a></li>
-    <li><a href="disclaimer">Disclaimer</a></li>
-          <li><a href="terms">Terms</a></li>
   </ul>
 </nav>
 
@@ -696,7 +650,6 @@
   </div>
 </section>
 
-
 </main>
 <section class="newsletter-section newsletter-inline" id="newsletter-inline" data-newsletter="inline" aria-labelledby="newsletter-inline-heading">
   <p class="newsletter-label">From the garden to your inbox</p>
@@ -756,27 +709,6 @@
       });
     });
   });
-  document.addEventListener("DOMContentLoaded", function() {
-    var hamburger = document.getElementById("navHamburger");
-    var navLinks = document.querySelector(".nav-links");
-    if (hamburger && navLinks) {
-      hamburger.addEventListener("click", function() {
-        hamburger.classList.toggle("open");
-        navLinks.classList.toggle("open");
-        var expanded = hamburger.getAttribute("aria-expanded") === "true";
-        hamburger.setAttribute("aria-expanded", String(!expanded));
-        hamburger.setAttribute("aria-label", !expanded ? "Close navigation menu" : "Open navigation menu");
-      });
-      navLinks.querySelectorAll("a").forEach(function(link) {
-        link.addEventListener("click", function() {
-          hamburger.classList.remove("open");
-          navLinks.classList.remove("open");
-          hamburger.setAttribute("aria-expanded", "false");
-          hamburger.setAttribute("aria-label", "Open navigation menu");
-        });
-      });
-    }
-  });
   document.querySelectorAll(".faq-question").forEach(function(btn) {
     btn.addEventListener("click", function() {
       var expanded = btn.getAttribute("aria-expanded") === "true";
@@ -786,19 +718,7 @@
     });
   });
 </script>
-<script>
-  document.addEventListener("keydown", function(event) {
-    var hamburger = document.getElementById("navHamburger");
-    var navLinks = document.querySelector(".nav-links");
-    if (event.key === "Escape" && hamburger && navLinks && navLinks.classList.contains("open")) {
-      hamburger.classList.remove("open");
-      navLinks.classList.remove("open");
-      hamburger.setAttribute("aria-expanded", "false");
-      hamburger.setAttribute("aria-label", "Open navigation menu");
-      hamburger.focus();
-    }
-  });
-</script>
+
   <script src="newsletter.js" defer></script>
 </body>
 </html>
