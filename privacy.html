@@ -63,92 +63,24 @@
     }
     .skip-link:focus { top: 0; outline: 3px solid var(--amber); outline-offset: 2px; }
 
-    .site-nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      height: 100px;
-      padding: 0 3.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(245,240,232,0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(59,42,26,0.12);
-    }
-    .nav-logo { display: flex; align-items: center; text-decoration: none; }
-    .nav-logo img { width: 84px; height: 84px; object-fit: contain; }
-    .nav-links { display: flex; gap: 2.25rem; align-items: center; list-style: none; }
-    .nav-links a {
-      color: var(--bark);
-      font-family: "DM Mono", monospace;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-decoration: none;
-      text-transform: uppercase;
-      opacity: 0.82;
-    }
-    .nav-links a:hover,
-    .nav-links a:focus-visible { opacity: 1; }
-    .nav-item-dropdown { position: relative; }
-    .dropdown-arrow { font-size: 0.6em; }
-    .dropdown-menu {
-      position: absolute;
-      top: 100%;
-      left: 50%;
-      min-width: 176px;
-      padding: 0.4rem 0;
-      transform: translateX(-50%);
-      background: var(--cream);
-      border: 1px solid rgba(59,42,26,0.14);
-      border-top: 2px solid var(--terracotta);
-      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-      list-style: none;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-    .dropdown-menu a {
-      display: block;
-      padding: 0.6rem 1.25rem;
-      font-size: 0.76rem;
-      white-space: nowrap;
-      border-bottom: 1px solid rgba(59,42,26,0.06);
-    }
-    .dropdown-menu li:last-child a { border-bottom: none; }
-    .nav-item-dropdown:hover > .dropdown-menu,
-    .nav-item-dropdown:focus-within > .dropdown-menu {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-    }
-    .nav-hamburger {
-      display: none;
-      width: 44px;
-      height: 44px;
-      padding: 8px;
-      border: 0;
-      background: none;
-      cursor: pointer;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-    }
-    .nav-hamburger span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: var(--bark);
-      transition: transform 0.3s, opacity 0.3s;
-    }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .nav-mobile-only { display: none; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     .page-header {
       position: relative;
@@ -331,51 +263,17 @@
     button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
 
     @media (max-width: 1100px) {
-      .site-nav { height: 66px; padding: 0 1.5rem; }
-      .nav-logo img { width: 44px; height: 44px; }
-      .nav-hamburger { display: flex; }
-      .nav-links {
-        display: none;
-        position: fixed;
-        top: 66px;
-        left: 0;
-        right: 0;
-        z-index: 99;
-        max-height: calc(100vh - 66px);
-        overflow-y: auto;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 0.5rem 0;
-        background: rgba(245,240,232,0.98);
-        border-bottom: 1px solid rgba(59,42,26,0.12);
-      }
-      .nav-links.open { display: flex; }
-      .nav-links > li { width: 100%; }
-      .nav-links > li > a {
-        display: flex;
-        align-items: center;
-        min-height: 44px;
-        padding: 0.9rem 2rem;
-        border-bottom: 1px solid rgba(59,42,26,0.06);
-        opacity: 1;
-      }
-      .dropdown-menu {
-        display: block;
-        position: static;
-        min-width: auto;
-        padding: 0;
-        transform: none;
-        background: rgba(59,42,26,0.04);
-        border: 0;
-        box-shadow: none;
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-      }
-      .dropdown-menu a { display: flex; align-items: center; min-height: 44px; padding: 0.75rem 2rem 0.75rem 3rem; white-space: normal; }
-      .dropdown-arrow { display: none; }
-      .nav-mobile-only { display: block; }
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
       .page-header { padding: 7rem 1.75rem 3rem; }
       .jump-nav { top: 66px; padding: 1rem 1.75rem; }
       .policy-body { padding: 3rem 1.75rem 4rem; }
@@ -444,38 +342,27 @@
   </script>
   <link rel="stylesheet" href="lifestyle-return.css">
   <link rel="stylesheet" href="newsletter.css">
+  <link rel="stylesheet" href="nav.css">
+  <script src="nav.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <nav class="site-nav" aria-label="Main navigation">
-    <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"></a>
-    <button class="nav-hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
-    <ul class="nav-links" id="navMenu" role="list">
-      <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
-      <li><a href="/">Home</a></li>
-      <li><a href="recipes">Recipes</a></li>
-      <li class="nav-item-dropdown">
-        <a href="herb-hub" class="dropdown-toggle" aria-haspopup="true">Harvest Hub <span class="dropdown-arrow" aria-hidden="true">&#9660;</span></a>
-        <ul class="dropdown-menu" role="list">
-          <li><a href="mint-guide">Mint Guide</a></li>
-          <li><a href="plum-guide">Plum Guide</a></li>
-          <li><a href="rosemary-guide">Rosemary Guide</a></li>
-          <li><a href="thyme-guide">Thyme Guide</a></li>
-          <li><a href="basil-guide">Basil Guide</a></li>
-          <li><a href="lavender-guide">Lavender Guide</a></li>
-          <li><a href="lemon-balm-guide">Lemon Balm Guide</a></li>
-        </ul>
-      </li>
-      <li><a href="garden-tips">Garden Tips</a></li>
-      <li><a href="planting-guide">Planting Guide</a></li>
-      <li><a href="bar-essentials">Bar Essentials</a></li>
-      <li><a href="blog">Blog</a></li>
-      <li><a href="about">About</a></li>
-      <li class="nav-mobile-only"><a href="disclaimer">Disclaimer</a></li>
-      <li class="nav-mobile-only"><a href="privacy" aria-current="page">Privacy</a></li>
-    </ul>
-  </nav>
+  <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"></a>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navMenu" role="list">
+    <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
+    <li><a href="/">Home</a></li>
+    <li><a href="recipes">Recipes</a></li>
+    <li><a href="herb-hub">Harvest Hub</a></li>
+    <li><a href="garden-tips">Garden Tips</a></li>
+    <li><a href="planting-guide">Planting Guide</a></li>
+    <li><a href="bar-essentials">Bar Essentials</a></li>
+    <li><a href="blog">Blog</a></li>
+    <li><a href="about">About</a></li>
+  </ul>
+</nav>
 
   <main id="main-content">
     <header class="page-header">
@@ -684,38 +571,7 @@
     </div>
   </footer>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      var hamburger = document.getElementById("navHamburger");
-      var navMenu = document.getElementById("navMenu");
-      if (!hamburger || !navMenu) return;
-
-      function closeMenu(returnFocus) {
-        hamburger.classList.remove("open");
-        navMenu.classList.remove("open");
-        hamburger.setAttribute("aria-expanded", "false");
-        hamburger.setAttribute("aria-label", "Open navigation menu");
-        if (returnFocus) hamburger.focus();
-      }
-
-      hamburger.addEventListener("click", function() {
-        var isOpen = hamburger.classList.toggle("open");
-        navMenu.classList.toggle("open", isOpen);
-        hamburger.setAttribute("aria-expanded", String(isOpen));
-        hamburger.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
-      });
-
-      navMenu.querySelectorAll("a").forEach(function(link) {
-        link.addEventListener("click", function() {
-          if (window.innerWidth <= 1100) closeMenu(false);
-        });
-      });
-
-      document.addEventListener("keydown", function(event) {
-        if (event.key === "Escape" && navMenu.classList.contains("open")) closeMenu(true);
-      });
-    });
-  </script>
+  
   <script src="newsletter.js" defer></script>
 </body>
 </html>

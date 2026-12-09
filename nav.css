@@ -1,0 +1,244 @@
+/* Shared site header, mobile menu, and breadcrumb.
+   Load this after each page's <style> so it overrides leftover nav rules. */
+
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 3.5rem;
+  height: 100px;
+  background: rgba(245, 240, 232, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(59, 42, 26, 0.12);
+  overflow: visible;
+}
+
+.site-nav .nav-logo {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  text-decoration: none;
+  line-height: 0;
+}
+
+.site-nav .nav-logo img {
+  display: block;
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.site-nav .nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav .nav-links a {
+  display: inline-block;
+  padding: 0.75rem 0;
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--bark, #3b2a1a);
+  opacity: 0.82;
+  transition: opacity 0.2s;
+}
+
+.site-nav .nav-links a:hover {
+  opacity: 1;
+}
+
+.site-nav .nav-links a.active,
+.site-nav .nav-links a[aria-current] {
+  opacity: 1;
+  padding-bottom: calc(0.75rem - 2px);
+  border-bottom: 2px solid var(--terracotta, #b85c38);
+}
+
+.site-nav .nav-hamburger {
+  display: none;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.site-nav .nav-hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--bark, #3b2a1a);
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.site-nav .nav-hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.site-nav .nav-hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.site-nav .nav-hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* One row once the eight labels fit. 1101–1240 is tightened so labels
+   do not wrap or collide with the logo. */
+@media (min-width: 1101px) and (max-width: 1240px) {
+  .site-nav {
+    padding: 0 1.5rem;
+  }
+
+  .site-nav .nav-links {
+    gap: 1.05rem;
+  }
+
+  .site-nav .nav-links a {
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* Tablet and phone: same collapsed menu, including 768–1100. */
+@media (max-width: 1100px) {
+  .site-nav .nav-hamburger {
+    display: flex;
+  }
+
+  .site-nav .nav-links {
+    display: none;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    right: 0;
+    z-index: 199;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: calc(100vh - 100px);
+    max-height: calc(100dvh - 100px);
+    padding: 0.5rem 0 0.75rem;
+    overflow-y: auto;
+    background: #f5f0e8;
+    border-bottom: 1px solid rgba(59, 42, 26, 0.12);
+  }
+
+  .site-nav .nav-links.open {
+    display: flex;
+  }
+
+  .site-nav .nav-links > li {
+    width: 100%;
+  }
+
+  .site-nav .nav-links > li > a,
+  .site-nav .nav-links a.active,
+  .site-nav .nav-links a[aria-current] {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.9rem 1.5rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+    opacity: 1;
+    border-bottom: 1px solid rgba(59, 42, 26, 0.06);
+    border-left: 3px solid transparent;
+  }
+
+  .site-nav .nav-links a.active,
+  .site-nav .nav-links a[aria-current] {
+    border-left-color: var(--terracotta, #b85c38);
+    padding-left: calc(1.5rem - 3px);
+  }
+}
+
+/* Match the 66px offset most pages already use under 900px. */
+@media (max-width: 900px) {
+  .site-nav {
+    height: 66px;
+    padding: 0 1.5rem;
+  }
+
+  .site-nav .nav-logo img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .site-nav .nav-links {
+    top: 66px;
+    max-height: calc(100vh - 66px);
+    max-height: calc(100dvh - 66px);
+  }
+}
+
+@media (min-width: 901px) {
+  .jump-nav {
+    top: 100px;
+  }
+}
+
+@media (max-width: 900px) {
+  .jump-nav {
+    top: 66px;
+  }
+}
+
+.breadcrumb {
+  background: var(--cream-dark, #ede5d8);
+  border-bottom: 1px solid var(--rule, #d4c4b0);
+  padding: 0.6rem 1.5rem;
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted, #6b5a4e);
+}
+
+.breadcrumb a {
+  color: var(--moss, #4a5e3a);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-nav .nav-hamburger span,
+  .site-nav .nav-links a {
+    transition: none;
+  }
+}
+
+@media print {
+  .site-nav,
+  .breadcrumb {
+    display: none !important;
+  }
+}

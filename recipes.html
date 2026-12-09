@@ -132,36 +132,14 @@
     html { scroll-behavior: smooth; }
     body { font-family: "Lora", Georgia, serif; background: var(--linen); color: var(--ink); overflow-x: hidden; }
 
-    /* NAV */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0 3.5rem;
-      height: 100px;
-      background: rgba(245,240,232,0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(59,42,26,0.12);
-    }
-    .nav-logo { text-decoration: none; display: flex; align-items: center; }
-    .nav-logo img { height: 84px; width: 84px; object-fit: contain; }
-    .nav-links { display: flex; gap: 2.25rem; list-style: none; flex-wrap: wrap; }
-    .nav-links a {
-      font-family: "DM Mono", monospace;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--bark);
-      text-decoration: none;
-      opacity: 0.82;
-      transition: opacity 0.2s;
-    }
-    .nav-links a:hover { opacity: 1; }
-    .nav-links a.active { opacity: 1; border-bottom: 2px solid var(--terracotta); padding-bottom: 2px; }
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* PAGE HEADER */
 .page-header {
@@ -445,10 +423,10 @@
     }
 
     @media (max-width: 900px) {
-      nav { padding: 0 1.5rem; height: 66px; }
-      .nav-logo img { height: 44px; width: 44px; }
-      .nav-links a { font-size: 0.82rem; font-weight: 400; letter-spacing: 0.1em; opacity: 0.85; }
-      .nav-links { gap: 1.25rem; }
+      
+      
+      
+      
       .page-header { padding: 7rem 1.75rem 3rem; }
       .header-eyebrow { font-size: 0.62rem; letter-spacing: 0.14em; }
       .controls-bar { padding: 1.25rem 1.75rem 1rem; }
@@ -479,57 +457,14 @@
     }
     .site-tagline strong { color: var(--amber); }
 
-    /* MOBILE NAV */
-    .nav-hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-      background: none;
-      border: none;
-    }
-    .nav-hamburger span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: var(--bark);
-      transition: all 0.3s;
-    }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    
+    
+    
+    
+    
+    
 
-    @media (max-width: 768px) {
-      .nav-hamburger { display: flex; }
-      .nav-links {
-        display: none;
-        position: fixed;
-        top: 66px;
-        left: 0; right: 0;
-        background: rgba(245,240,232,0.98);
-        backdrop-filter: blur(8px);
-        flex-direction: column;
-        gap: 0;
-        border-bottom: 1px solid rgba(59,42,26,0.12);
-        z-index: 99;
-        padding: 0.5rem 0;
-      }
-      .nav-links.open { display: flex; }
-      .nav-links li { width: 100%; }
-      .nav-links a {
-        display: block;
-        padding: 0.9rem 2rem;
-        font-size: 0.82rem;
-        opacity: 1;
-        border-bottom: 1px solid rgba(59,42,26,0.06);
-      }
-      .nav-links a.active {
-        border-bottom: 1px solid rgba(59,42,26,0.06);
-        border-left: 3px solid var(--terracotta);
-        padding-left: calc(2rem - 3px);
-      }
-    }
+    
 
     /* ── IMAGE CARDS ── */
     .card-image {
@@ -667,15 +602,8 @@
       outline-offset: 3px;
     }
 
-
-
-    /* ── NAV TOUCH TARGET (min 44px, WCAG 2.5.5) ── */
-    @media (min-width: 769px) {
-      .nav-links a {
-        padding: 0.75rem 0;
-        display: inline-block;
-      }
-    }
+    
+    
     /* ── PREFERS REDUCED MOTION ── */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -736,26 +664,26 @@
   <link rel="stylesheet" href="hero-scale.css">
   <link rel="stylesheet" href="lifestyle-return.css">
   <link rel="stylesheet" href="newsletter.css">
+  <link rel="stylesheet" href="nav.css">
+  <script src="nav.js" defer></script>
 </head>
 <body>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<nav aria-label="Main navigation">
-  <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"  loading="lazy"></a>
-  <button class="nav-hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+<nav class="site-nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo"><img src="images/logo.png" alt="From Bed to Bar — home" width="84" height="84"></a>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="navMenu" role="list">
     <li class="mint2be-return-nav"><a href="https://mint2belifestyle.com/">Back to Mint2Be Lifestyle</a></li>
     <li><a href="/">Home</a></li>
-    <li><a href="recipes">Recipes</a></li>
+    <li><a href="recipes" class="active" aria-current="page">Recipes</a></li>
     <li><a href="herb-hub">Harvest Hub</a></li>
     <li><a href="garden-tips">Garden Tips</a></li>
     <li><a href="planting-guide">Planting Guide</a></li>
     <li><a href="bar-essentials">Bar Essentials</a></li>
     <li><a href="blog">Blog</a></li>
     <li><a href="about">About</a></li>
-    <li><a href="disclaimer">Disclaimer</a></li>
-          <li><a href="terms">Terms</a></li>
   </ul>
 </nav>
 
@@ -969,8 +897,8 @@
     <div data-href="christmas-morning-citrus-spritz" class="recipe-card" data-tags="mocktail" data-name="Christmas Morning Citrus Spritz" data-season="winter" data-spirit="none" data-ingredients="orange cranberry rosemary" data-garden="1" data-order="0" data-inseason="true">
       <div class="card-image">
         <picture>
-          <source type="image/webp" srcset="images/guides/rosemary-guide-hero-1600.webp">
-          <img src="images/guides/rosemary-guide-hero-1600.jpg" alt="A pale drink with a rosemary sprig, fresh rosemary, and cut lemons on a garden table" loading="lazy" width="1600" height="900">
+          <source type="image/webp" srcset="images/spritz-tree-hero-800.webp">
+          <img src="images/spritz-tree-hero-800.jpg" alt="A pink-red citrus spritz in a stemmed wine glass with a citrus wheel and rosemary sprig, flocked Christmas tree with lights behind, halved citrus on a wooden board" loading="lazy" width="800" height="1067" style="object-position: center 28%;">
         </picture>
       </div>
       <div class="card-top" data-emoji="🍊">
@@ -1498,8 +1426,6 @@
 
     <div class="no-results" id="noResults">No recipes match your search — try adjusting the filters.</div>
 
-
-
   <!-- Lavender Syrup -->
   <div class="recipe-card" data-tags="syrup" data-name="Lavender Syrup" data-season="spring" data-spirit="none" data-ingredients="lavender" data-garden="1" data-order="11" data-inseason="true">
     <div class="card-image">    <picture>
@@ -1528,7 +1454,6 @@
       </div>
     </div>
   </div>
-
 
   <!-- ── PLUM CLUSTER CARDS ── -->
   <div data-href="cocktails-plum-bourbon-sour" class="recipe-card" data-tags="cocktail" data-name="Plum Bourbon Sour" data-season="summer" data-spirit="bourbon" data-ingredients="plum lemon bourbon" data-garden="2" data-order="15" data-inseason="true">
@@ -1925,7 +1850,6 @@
     </ul>
   </div>
 
-
   <section class="newsletter-section newsletter-footer" id="newsletter" data-newsletter="footer" aria-labelledby="newsletter-footer-heading">
     <p class="newsletter-label">Stay Connected</p>
     <h2 class="newsletter-heading" id="newsletter-footer-heading">Recipes in your inbox, <em>in season.</em></h2>
@@ -2225,43 +2149,6 @@
   });
 </script>
 
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    var hamburger = document.getElementById("navHamburger");
-    var navLinks = document.querySelector(".nav-links");
-    if (hamburger && navLinks) {
-      hamburger.addEventListener("click", function() {
-        hamburger.classList.toggle("open");
-        navLinks.classList.toggle("open");
-        var expanded = hamburger.getAttribute("aria-expanded") === "true";
-        hamburger.setAttribute("aria-expanded", String(!expanded));
-        hamburger.setAttribute("aria-label", !expanded ? "Close navigation menu" : "Open navigation menu");
-      });
-      // Close menu when a link is clicked
-      navLinks.querySelectorAll("a").forEach(function(link) {
-        link.addEventListener("click", function() {
-          hamburger.classList.remove("open");
-          navLinks.classList.remove("open");
-          hamburger.setAttribute("aria-expanded", "false");
-          hamburger.setAttribute("aria-label", "Open navigation menu");
-        });
-      });
-    }
-  });
-</script>
-<script>
-  document.addEventListener("keydown", function(event) {
-    var hamburger = document.getElementById("navHamburger");
-    var navLinks = document.querySelector(".nav-links");
-    if (event.key === "Escape" && hamburger && navLinks && navLinks.classList.contains("open")) {
-      hamburger.classList.remove("open");
-      navLinks.classList.remove("open");
-      hamburger.setAttribute("aria-expanded", "false");
-      hamburger.setAttribute("aria-label", "Open navigation menu");
-      hamburger.focus();
-    }
-  });
-</script>
   <script src="newsletter.js" defer></script>
 </body>
 </html>
