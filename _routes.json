@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "include": [
+    "/output",
+    "/output/*",
+    "/*.md",
+    "/*.txt",
+    "/*.pdf",
+    "/*.sh",
+    "/*.py",
+    "/.gitignore",
+    "/README",
+    "/readme",
+    "/NOTES",
+    "/notes"
+  ],
+  "exclude": [
+    "/robots.txt",
+    "/simple-syrup-jar-labels.pdf"
+  ]
+}
