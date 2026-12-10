@@ -3,75 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | From Bed to Bar</title>
-  <meta name="description" content="From Bed to Bar is Stephanie's garden-to-glass project — real recipes built around what you actually grow, for home gardeners and curious home bartenders." />
+  <title>About Our Garden-to-Glass Family | From Bed to Bar</title>
+  <meta name="description" content="Steven and Stephanie Freitas grow herbs and plums in their Folsom backyard and turn them into simple syrups, mocktails, and everyday recipes." />
   <link rel="canonical" href="https://frombedtobar.com/about" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="From Bed to Bar" />
-  <meta property="og:title" content="About From Bed to Bar | Garden-to-Glass Cocktails & Mocktails" />
-  <meta property="og:description" content="From Bed to Bar is Stephanie's garden-to-glass project — real recipes built around what you actually grow, for home gardeners and curious home bartenders." />
+  <meta property="og:title" content="About Our Garden-to-Glass Family | From Bed to Bar" />
+  <meta property="og:description" content="Steven and Stephanie Freitas grow herbs and plums in their Folsom backyard and turn them into simple syrups, mocktails, and everyday recipes." />
   <meta property="og:url" content="https://frombedtobar.com/about" />
   <meta property="og:image" content="https://frombedtobar.com/images/heroes/about-hero.png" />
+  <meta property="og:image:alt" content="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="About From Bed to Bar | Garden-to-Glass Cocktails & Mocktails" />
-  <meta name="twitter:description" content="From Bed to Bar is Stephanie's garden-to-glass project — real recipes built around what you actually grow, for home gardeners and curious home bartenders." />
+  <meta name="twitter:title" content="About Our Garden-to-Glass Family | From Bed to Bar" />
+  <meta name="twitter:description" content="Steven and Stephanie Freitas grow herbs and plums in their Folsom backyard and turn them into simple syrups, mocktails, and everyday recipes." />
   <meta name="twitter:image" content="https://frombedtobar.com/images/heroes/about-hero.png" />
+  <meta name="twitter:image:alt" content="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds" />
 
   <link rel="preload" as="image" href="/images/heroes/about-hero-1600.avif" type="image/avif">
   <meta name="theme-color" content="#4a5e3a" />
 
-  <!-- JSON-LD: Person + Organization -->
+  <!-- JSON-LD: AboutPage, no Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Person",
-        "@id": "https://frombedtobar.com/#stephanie",
-        "name": "Stephanie",
+        "@type": "AboutPage",
+        "@id": "https://frombedtobar.com/about#page",
         "url": "https://frombedtobar.com/about",
-        "description": "Home gardener and cocktail enthusiast behind From Bed to Bar — a garden-to-glass project built around seasonal ingredients grown at home. Stephanie started From Bed to Bar to help home gardeners turn what they grow into something worth pouring.",
-        "knowsAbout": [
-          "Home gardening",
-          "Cocktail making",
-          "Mocktail recipes",
-          "Herb gardening",
-          "Seasonal drinks",
-          "Garden-to-glass bartending"
-        ],
-        "worksFor": {
+        "name": "About Our Garden-to-Glass Family",
+        "description": "Steven and Stephanie Freitas grow herbs and plums in their Folsom backyard and turn them into simple syrups, mocktails, and everyday recipes.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://frombedtobar.com/#website"
+        },
+        "about": {
           "@id": "https://frombedtobar.com/#organization"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://frombedtobar.com/images/heroes/about-hero.png"
         }
       },
       {
         "@type": "Organization",
         "@id": "https://frombedtobar.com/#organization",
         "name": "From Bed to Bar",
-        "url": "https://frombedtobar.com",
+        "url": "https://frombedtobar.com/",
         "logo": "https://frombedtobar.com/images/brand/from-bed-to-bar-icon-v1.svg",
-        "description": "Garden-to-glass cocktail and mocktail recipes built around what you actually grow at home.",
-        "founder": {
-          "@id": "https://frombedtobar.com/#stephanie"
-        },
         "sameAs": [
-          "https://instagram.com/frombedtobar"
-        ]
-      },
-      {
-        "@type": "AboutPage",
-        "@id": "https://frombedtobar.com/about#page",
-        "url": "https://frombedtobar.com/about",
-        "name": "About From Bed to Bar",
-        "description": "The story behind From Bed to Bar — a garden-to-glass project by Stephanie for home gardeners and curious home bartenders.",
-        "isPartOf": {
-          "@id": "https://frombedtobar.com/#website"
-        },
-        "about": {
-          "@id": "https://frombedtobar.com/#organization"
+          "https://instagram.com/frombedtobar",
+          "https://www.pinterest.com/frombedtobar"
+        ],
+        "description": "Garden-to-glass simple syrups, mocktails, cocktails, and everyday recipes from a Folsom, California backyard.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Folsom",
+          "addressRegion": "CA",
+          "addressCountry": "US"
         }
       },
       {
@@ -79,7 +72,7 @@
         "@id": "https://frombedtobar.com/#website",
         "url": "https://frombedtobar.com/",
         "name": "From Bed to Bar",
-        "description": "Garden-to-glass cocktail and mocktail recipes, garden tips, and seasonal planting guides for home bartenders and gardeners.",
+        "description": "Garden-to-glass simple syrups, mocktails, cocktails, and everyday recipes from a Folsom, California backyard.",
         "inLanguage": "en-US",
         "publisher": {
           "@id": "https://frombedtobar.com/#organization"
@@ -264,6 +257,35 @@
     }
     .find-text { font-size: 0.97rem; line-height: 1.8; color: rgba(30,22,14,0.82); }
     .find-text strong { color: var(--bark); font-weight: 600; }
+    .find-list + p { margin-top: 1.35rem; }
+    .about-section a {
+      color: #a8502e;
+      text-decoration: underline;
+      text-underline-offset: 0.16em;
+    }
+    .about-section a:hover { color: var(--bark); }
+
+    .family-project {
+      background: var(--parchment);
+      border-left: 4px solid var(--moss);
+      padding: 1.35rem 1.5rem 1.45rem;
+      border-radius: 0 4px 4px 0;
+    }
+    .family-project p:last-child { margin-bottom: 0; }
+    .family-credit {
+      margin-top: 2.75rem;
+      font-family: "DM Mono", monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      line-height: 1.6;
+      color: rgba(30,22,14,0.62);
+    }
+    .family-credit a {
+      color: #a8502e;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+    }
+    .family-credit a:hover { color: var(--bark); }
 
     /* How Recipes Are Built — numbered steps */
     .recipe-method { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.25rem; }
@@ -448,14 +470,17 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
-      
-      
-      
-      
+      .header-inner,
+      .header-inner-wrap {
+        max-width: none;
+        padding: 2.25rem 1.35rem 2.5rem;
+      }
+      .header-sub { max-width: none; }
       .page-hero { padding: 7rem 1.75rem 4rem; }
-      .about-body { padding: 4rem 1.75rem 2rem; }
-      .section-divider { margin: 0 1.75rem 3rem; }
-      .cta-section { padding: 4rem 1.75rem; }
+      .about-body { padding: 3.25rem 1.25rem 1.5rem; }
+      .section-divider { margin: 0 1.25rem 2.75rem; }
+      .cta-section { padding: 3.25rem 1.25rem; }
+      .cta-sub { margin-bottom: 1.75rem; }
     }
   
 
@@ -474,7 +499,7 @@
 
     /* ── CONTRAST FIXES (WCAG 1.4.3 AA) ── */
     .section-label,
-    .section-eyebrow,{
+    .section-eyebrow {
       color: #a8502e; /* darkened from --terracotta for WCAG AA (5.10:1 on light, 4.81:1 on cream) */
     }
 
@@ -724,7 +749,7 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
     <picture>
     <source type="image/avif" srcset="images/heroes/about-hero-1600.avif">
     <source type="image/webp" srcset="images/heroes/about-hero-1600.webp">
-    <img src="images/heroes/about-hero-1600.jpg" alt="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds" class="page-header-bg" fetchpriority="high" width="1600" height="900" data-pin-description="About. A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds">
+    <img src="images/heroes/about-hero-1600.jpg" alt="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds" class="page-header-bg" fetchpriority="high" width="1600" height="900" data-pin-description="A sunset garden table set with mint, syrup bottles, a rosemary cocktail, plums, lemons, and blackberries beside raised herb beds">
   </picture>
 
   <div class="header-inner">
@@ -734,12 +759,12 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
     </p>
 
     <h1 class="header-title">
-      Rooted in the Garden.<br>
-      Raised Around the Table.
+      From the backyard<br>
+      <em>to the glass.</em>
     </h1>
 
     <p class="header-sub">
-      From Bed to Bar is a journey toward slower living, seasonal recipes, and gathering with the people we love. What started in the garden has become a way of reconnecting with home, hospitality, and the simple joy of creating something beautiful together.
+      Steven and Stephanie Freitas. A Folsom family turning backyard herbs and plums into syrups, mocktails, and everyday recipes.
     </p>
 
   </div>
@@ -751,111 +776,71 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
 
   <div class="about-body">
 
-    <!-- Section 1: Why I Started -->
-    <section class="about-section" id="why">
-      <p class="section-eyebrow">The origin</p>
-      <h2>Why I Started From Bed to Bar</h2>
-      <p>I'm Stephanie. I'm a home gardener who also enjoys a well-made drink — and for a long time, those two things felt completely separate. I'd grow mint that I didn't know what to do with. I'd pick lavender and let it dry out on the counter. I had a lemon verbena plant that sat there looking beautiful and entirely unused.</p>
-      <p>At some point it clicked that everything I was growing was already in cocktail recipes — it just wasn't labeled that way. The mint in my raised bed was a mojito waiting to happen. The rosemary by the back fence was a sour looking for a bourbon. The elderflower I almost ripped out was practically a spritz on its own.</p>
-      <p>From Bed to Bar started as a way for me to document what I was figuring out: which herbs work well in drinks, how to turn a backyard harvest into something worth pouring, and how to do all of it without needing a professional bar setup or a bartending certificate. It's grown from there, but that's still the heart of it — practical, garden-first, honest about what actually works at home.</p>
+    <section class="about-section" id="who">
+      <p class="section-eyebrow">Who we are</p>
+      <h2>A family garden in Folsom</h2>
+      <p>We're Steven and Stephanie Freitas. We live in Folsom, California, in the greater Sacramento area. From Bed to Bar is our garden-to-glass project: a simpler, slower life with real ingredients from the backyard.</p>
+      <p>Rosemary, lavender, thyme, mint, and basil grow out back, and so do the plums. When the trees come in, they come in hard. Most of that fruit becomes <a href="preserves-plum-jam">Stephanie's family plum jam</a>. We set a pound or two aside before the sugar goes in, and that fruit becomes plum syrup. The herbs take the same path. Cut them, steep a syrup, and the jar in the fridge is ready for a drink or for dinner.</p>
+      <p>The site is mocktail-first. Most of the drinks are alcohol-free, or they have a zero-proof version, so the whole table can have a glass. A spirit is optional. The garden is what we start with.</p>
     </section>
 
     <hr class="section-divider" />
 
-    <!-- Section 2: What You'll Find Here -->
     <section class="about-section" id="what">
       <p class="section-eyebrow">What's here</p>
-      <h2>What You'll Find Here</h2>
-      <p>From Bed to Bar is built for home gardeners, beginners at the bar, and anyone who wants to actually use what they grow. You don't need a lot of equipment. You don't need an impressive spirits collection. You need a garden — even a small one — and some curiosity.</p>
+      <h2>What you'll find here</h2>
+      <p>A few pages hold most of the site. Start with whatever matches what you have on hand.</p>
       <ul class="find-list">
         <li class="find-item">
-          <div class="find-icon">🌿</div>
-          <div class="find-text"><strong>Cocktail and mocktail recipes</strong> built around real garden ingredients — herbs, edible flowers, fruit, and homegrown syrups. Every recipe includes a non-alcoholic version, because garden-forward drinks don't need alcohol to be worth making.</div>
+          <div class="find-icon" aria-hidden="true">🌿</div>
+          <div class="find-text"><a href="recipes"><strong>Recipes</strong></a> for mocktails, cocktails, syrups, and the everyday recipes that come from the same garden.</div>
         </li>
         <li class="find-item">
-          <div class="find-icon">🪴</div>
-          <div class="find-text"><strong>Garden tips</strong> for growing plants that are genuinely useful at the bar — including which varieties are worth the effort, how to harvest without killing the plant, and how to preserve what you grow.</div>
+          <div class="find-icon" aria-hidden="true">🍯</div>
+          <div class="find-text"><a href="simple-syrup-gifts"><strong>Simple syrups</strong></a> from rosemary, thyme, lavender, basil, mint, and plum, including how a jar comes together.</div>
         </li>
         <li class="find-item">
-          <div class="find-icon">📅</div>
-          <div class="find-text"><strong>A zone-by-zone planting guide</strong> so you can plan what to grow, when to sow, and what's likely to thrive in your climate.</div>
+          <div class="find-icon" aria-hidden="true">🎄</div>
+          <div class="find-text"><a href="christmas-mocktails"><strong>Christmas mocktails</strong></a> — alcohol-free drinks from the garden, with notes for making them ahead of a party.</div>
         </li>
         <li class="find-item">
-          <div class="find-icon">🍋</div>
-          <div class="find-text"><strong>Bar essentials guidance</strong> covering the basic tools, techniques, and pantry staples that make home bartending less intimidating — without pushing you to buy more than you need.</div>
+          <div class="find-icon" aria-hidden="true">🍑</div>
+          <div class="find-text"><a href="plum-guide"><strong>The plum guide</strong></a> for the trees, the harvest, and what to do when the baskets fill up.</div>
         </li>
         <li class="find-item">
-          <div class="find-icon">📖</div>
-          <div class="find-text"><strong>Blog posts</strong> on seasonal ingredients, what's growing in the garden right now, and the practical side of going garden-to-glass at home.</div>
+          <div class="find-icon" aria-hidden="true">🪴</div>
+          <div class="find-text"><a href="herb-hub"><strong>The herb hub</strong></a> — the Harvest Hub in the menu — for growing, cutting, and using the backyard herbs.</div>
+        </li>
+        <li class="find-item">
+          <div class="find-icon" aria-hidden="true">🏷️</div>
+          <div class="find-text"><a href="simple-syrup-jar-labels"><strong>Printable jar labels</strong></a> for the six garden syrups. Recipe pages also include a printable card — look for Print Recipe.</div>
         </li>
       </ul>
+      <p>If you cook from the garden, know the plant and skip anything that has been sprayed. The <a href="disclaimer">disclaimer</a> has the fuller note, including alcohol.</p>
     </section>
 
     <hr class="section-divider" />
 
-    <!-- Section 3: How Recipes Are Built -->
-    <section class="about-section" id="recipes">
-      <p class="section-eyebrow">The approach</p>
-      <h2>How Recipes Are Built</h2>
-      <p>Every recipe on this site starts with the garden, not the spirit. That changes the way drinks get developed — it's seasonal first, substitution-friendly, and realistic about what home gardeners actually have on hand.</p>
-      <div class="recipe-method">
-        <div class="method-step">
-          <div class="step-number">01</div>
-          <div class="step-body"><strong>Real ingredients, not idealized ones.</strong> Recipes are built around what you can actually grow — not obscure botanical extracts or ingredients you'd only find at a specialty importer. If a plant is in the recipe, it's one you can reasonably grow at home or find at a farmers' market.</div>
-        </div>
-        <div class="method-step">
-          <div class="step-number">02</div>
-          <div class="step-body"><strong>Seasonal thinking baked in.</strong> What you can pour in May isn't the same as what you can pour in October. Recipes are written with seasonality in mind, and I try to be clear about when something is at its best and what you can substitute when it's not.</div>
-        </div>
-        <div class="method-step">
-          <div class="step-number">03</div>
-          <div class="step-body"><strong>Approachable technique.</strong> Drinks here use methods a home cook can follow — muddling, shaking, simple syrups, infusions. If a technique requires specialised bar equipment, I'll say so and offer a workaround.</div>
-        </div>
-        <div class="method-step">
-          <div class="step-number">04</div>
-          <div class="step-body"><strong>Mocktails are first-class.</strong> Every recipe includes a non-alcoholic version — not as an afterthought, but developed alongside the original. The garden flavours are the point; the spirit is optional.</div>
-        </div>
-        <div class="method-step">
-          <div class="step-number">05</div>
-          <div class="step-body"><strong>Honest about limitations.</strong> I'm not a trained bartender or a professional recipe developer. These recipes reflect what works in my garden and kitchen. If something could go multiple ways or depends on your specific ingredients, I'll say that plainly rather than pretending there's one perfect version.</div>
-        </div>
+    <section class="about-section" id="mint2be">
+      <p class="section-eyebrow">Also ours</p>
+      <h2>Our other family project</h2>
+      <div class="family-project">
+        <p><a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a> is our other family project. It is a family-owned apparel and custom gift brand — tees, hoodies, and personalized gifts, made in-house in Folsom.</p>
       </div>
     </section>
 
-    <hr class="section-divider" />
-
-    <!-- Section 4: Safety -->
-    <section class="about-section" id="safety">
-      <p class="section-eyebrow">Important to know</p>
-      <h2>A Note on Gardening, Foraging & Safety</h2>
-      <p>Growing your own ingredients is one of the most rewarding parts of the garden-to-glass approach. But it comes with responsibility — especially when those ingredients end up in what you eat and drink.</p>
-      <p>Please keep these points in mind:</p>
-
-      <div class="safety-callout">
-        <p class="safety-callout-label">🌱 Garden & foraging safety</p>
-        <ul class="safety-list">
-          <li><strong>Identify plants correctly before you use them.</strong> Many edible plants have toxic lookalikes. If you're foraging rather than growing your own, be certain of what you're picking. When in doubt, don't use it.</li>
-          <li><strong>Only use food-safe, edible plants.</strong> Not everything that looks like a herb is safe to consume. Stick to verified edible varieties, and cross-check before trying anything unfamiliar.</li>
-          <li><strong>Avoid sprayed or chemically treated plants.</strong> Don't use plants that have been treated with pesticides, herbicides, or other chemicals not approved for food use. Grow your own where you can, and know the source when you don't.</li>
-          <li><strong>Some plants cause reactions in some people.</strong> Allergies to herbs, flowers, and botanicals are real. If you or your guests have known sensitivities, check ingredients carefully.</li>
-        </ul>
-        <p>If you're ever unsure about plant identification or food safety, the right call is to leave it out. No cocktail is worth a health risk.</p>
-      </div>
-
-      <p style="margin-top: 1.5rem;">On alcohol: every recipe on this site includes a mocktail version. If you're making the alcoholic version, please drink responsibly, know your limits, and never drive after drinking. This site is intended for adults of legal drinking age. See our <a href="disclaimer" style="color: var(--terracotta); text-decoration: underline;">full disclaimer</a> for more.</p>
-    </section>
+    <p class="family-credit">Made by the family behind <a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a>.</p>
 
   </div><!-- /about-body -->
 
   <!-- ── CTA ── -->
-  <section class="cta-section">
-    <p class="cta-eyebrow">Ready to get started?</p>
-    <h2 class="cta-title">Start with what's growing.</h2>
-    <p class="cta-sub">Browse recipes built around real garden ingredients, or find out what to grow this season for the best drinks.</p>
+  <section class="cta-section" aria-labelledby="email-cta-title">
+    <p class="cta-eyebrow">From the garden</p>
+    <h2 class="cta-title" id="email-cta-title">Want the next one by email?</h2>
+    <p class="cta-sub">The list is just below. A couple of notes a month, when the garden changes. You can leave whenever you like.</p>
     <div class="cta-links">
-      <a href="recipes" class="cta-link primary">Browse Recipes</a>
-      <a href="garden-tips" class="cta-link">Garden Tips</a>
-      <a href="planting-guide" class="cta-link">Planting Guide</a>
+      <a href="#newsletter" class="cta-link primary">Get the email</a>
+      <a href="recipes" class="cta-link">Browse recipes</a>
     </div>
   </section>
 
@@ -913,6 +898,13 @@ footer { display: block; text-align: initial; align-items: initial; gap: 0; }
           <li><a href="terms">Terms</a></li>
           <li><a href="privacy">Privacy</a></li>
           <li><a href="https://mint2belifestyle.com/">Mint2Be Lifestyle</a></li>
+        </ul>
+      </div>
+      <div class="footer-group">
+        <h3 class="footer-group-heading">Follow</h3>
+        <ul class="footer-group-links" role="list">
+          <li><a href="https://instagram.com/frombedtobar">Instagram</a></li>
+          <li><a href="https://www.pinterest.com/frombedtobar">Pinterest</a></li>
         </ul>
       </div>
     </nav>
